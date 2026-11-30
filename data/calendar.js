@@ -1,5 +1,5 @@
 window.MARKET_CALENDAR = {
-  "updatedAt": "2026-11-29T19:39:25+09:00",
+  "updatedAt": "2026-11-30T20:52:50+09:00",
   "coverage": [
     "2026-11-01",
     "2026-12-31"
@@ -1066,6 +1066,72 @@ window.MARKET_CALENDAR = {
   "analystTrends": [],
   "news": [
     {
+      "title": "[東証]監理銘柄（確認中）の指定：（株）壱番屋",
+      "url": "https://www.jpx.co.jp/news/1023/20261130-13.html",
+      "publisher": "JPX",
+      "date": "2026-11-30T19:25:00+09:00"
+    },
+    {
+      "title": "Piero Cipollone: Interview with The Asian Banker",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+      "publisher": "ECB",
+      "date": "2026-11-30T19:00:00+09:00"
+    },
+    {
+      "title": "[OSE,JPX総研]JPX日経インデックス400及びJPX日経中小型株指数の構成銘柄の除外について",
+      "url": "https://www.jpx.co.jp/news/6030/20261130-01.html",
+      "publisher": "JPX",
+      "date": "2026-11-30T17:45:00+09:00"
+    },
+    {
+      "title": "[東証]上場廃止等の決定：フューチャー（株）",
+      "url": "https://www.jpx.co.jp/news/1023/20261130-11.html",
+      "publisher": "JPX",
+      "date": "2026-11-30T17:10:00+09:00"
+    },
+    {
+      "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2026年10～12月）［日程更新］",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
+      "publisher": "日本銀行",
+      "date": "2026-11-30T17:00:00+09:00"
+    },
+    {
+      "title": "[東証]監理銘柄（確認中）の指定：（株）データホライゾン",
+      "url": "https://www.jpx.co.jp/news/1023/20261130-12.html",
+      "publisher": "JPX",
+      "date": "2026-11-30T16:10:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場の承認（ETF）：AmovaETF 日経商社株トップ10（アモーヴァ・アセットマネジメント）",
+      "url": "https://www.jpx.co.jp/news/1070/20261130.html",
+      "publisher": "JPX",
+      "date": "2026-11-30T16:00:00+09:00"
+    },
+    {
+      "title": "[東証]上場廃止等の決定：アスミホールディングス（株）",
+      "url": "https://www.jpx.co.jp/news/1021/20261130-18.html",
+      "publisher": "JPX",
+      "date": "2026-11-30T12:15:00+09:00"
+    },
+    {
+      "title": "決済動向（10月）",
+      "url": "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf",
+      "publisher": "日本銀行",
+      "date": "2026-11-30T11:00:00+09:00"
+    },
+    {
+      "title": "学生向けコンテスト「第22回　日銀グランプリ」決勝大会の結果について",
+      "url": "https://www.boj.or.jp/about/nichigin_gp/ngp_release/ngp261130.htm",
+      "publisher": "日本銀行",
+      "date": "2026-11-30T11:00:00+09:00"
+    },
+    {
+      "title": "【挨拶】植田総裁「最近の金融経済情勢と金融政策運営」（名古屋）",
+      "url": "https://www.boj.or.jp/about/press/koen_2026/ko261130a.htm",
+      "publisher": "日本銀行",
+      "date": "2026-11-30T10:05:00+09:00"
+    },
+    {
       "title": "Boris Vujčić: Interview with Kurier",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
       "publisher": "ECB",
@@ -1126,42 +1192,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-11-27T16:00:00+09:00"
     },
     {
-      "title": "[東証]TOKYO PRO Marketへの上場申請：（株）ランドピア",
-      "url": "https://www.jpx.co.jp/equities/products/tpm/issues/index.html",
-      "publisher": "JPX",
-      "date": "2026-11-27T16:00:00+09:00"
-    },
-    {
-      "title": "[東証]上場廃止理由及び上場廃止日の変更：（株）さいか屋",
-      "url": "https://www.jpx.co.jp/news/1021/20261127-21.html",
-      "publisher": "JPX",
-      "date": "2026-11-27T16:00:00+09:00"
-    },
-    {
-      "title": "[東証]上場廃止に係る猶予期間からの解除：サンケイリアルエステート投資法人",
-      "url": "https://www.jpx.co.jp/news/1021/20261127-18.html",
-      "publisher": "JPX",
-      "date": "2026-11-27T16:00:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の呼値の単位：Ｏｎｅ ＥＴＦ 円建て社債（コード685A）",
-      "url": "https://www.jpx.co.jp/news/1030/20261127-01.html",
-      "publisher": "JPX",
-      "date": "2026-11-27T16:00:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の初値決定前の気配運用について：ジャパンホームシールド（株）",
-      "url": "https://www.jpx.co.jp/news/1031/20261127_01.html",
-      "publisher": "JPX",
-      "date": "2026-11-27T13:00:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の初値決定前の気配運用について：InfiniCloud（株）",
-      "url": "https://www.jpx.co.jp/news/1031/20261127_02.html",
-      "publisher": "JPX",
-      "date": "2026-11-27T13:00:00+09:00"
-    },
-    {
       "title": "【講演】神山理事「デジタルマネーと決済：新たなパラダイムへの移行」（IMF MCM-OAP Seminar in Tokyo）",
       "url": "https://www.boj.or.jp/about/press/koen_2026/ko261127a.htm",
       "publisher": "日本銀行",
@@ -1184,18 +1214,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.boj.or.jp/statistics/boj/other/other_gai/gai2609.pdf",
       "publisher": "日本銀行",
       "date": "2026-11-26T16:10:00+09:00"
-    },
-    {
-      "title": "地域金融強化のための特別当座預金制度に基づく特別付利の実施について",
-      "url": "https://www.boj.or.jp/finsys/rfs/rfs261126.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-11-26T16:00:00+09:00"
-    },
-    {
-      "title": "【挨拶】田村審議委員「わが国の経済・物価情勢と金融政策」（山梨）",
-      "url": "https://www.boj.or.jp/about/press/koen_2026/ko261126a.htm",
-      "publisher": "日本銀行",
-      "date": "2026-11-26T10:00:00+09:00"
     },
     {
       "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
@@ -1246,18 +1264,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-11-25T19:00:00+09:00"
     },
     {
-      "title": "日本銀行が保有する国債の銘柄別残高",
-      "url": "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261120.xlsx",
-      "publisher": "日本銀行",
-      "date": "2026-11-25T17:00:00+09:00"
-    },
-    {
-      "title": "消費者物価のコア指標",
-      "url": "https://www.boj.or.jp/research/research_data/cpi/index.htm",
-      "publisher": "日本銀行",
-      "date": "2026-11-25T14:00:00+09:00"
-    },
-    {
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "date": "2026-11-25T04:00:00+09:00"
@@ -1273,12 +1279,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
       "publisher": "ECB",
       "date": "2026-11-24T20:00:00+09:00"
-    },
-    {
-      "title": "Philip R. Lane: Climate change and monetary policy",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
-      "publisher": "ECB",
-      "date": "2026-11-23T23:30:00+09:00"
     },
     {
       "title": "SEC Issues Proposal to Restructure the Consolidated Audit Trail",
