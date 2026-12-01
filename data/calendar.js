@@ -1,8 +1,8 @@
 window.MARKET_CALENDAR = {
-  "updatedAt": "2026-11-30T20:52:50+09:00",
+  "updatedAt": "2026-12-02T04:34:02+09:00",
   "coverage": [
-    "2026-11-01",
-    "2026-12-31"
+    "2026-12-01",
+    "2027-01-31"
   ],
   "events": [
     {
@@ -659,8 +659,8 @@ window.MARKET_CALENDAR = {
       "title": "個人所得・支出（PCE）",
       "category": "経済指標",
       "region": "米国",
-      "detail": "FRED公表カレンダー",
-      "url": "https://fred.stlouisfed.org/release?rid=54",
+      "detail": "BEA公式発表",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026",
       "result": {
         "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026",
         "publishedAt": "2026-10-29T21:30:00+09:00",
@@ -742,15 +742,6 @@ window.MARKET_CALENDAR = {
           }
         ]
       }
-    },
-    {
-      "date": "2026-11-04",
-      "time": "00:00",
-      "title": "求人労働異動調査（JOLTS）",
-      "category": "経済指標",
-      "region": "米国",
-      "detail": "FRED公表カレンダー",
-      "url": "https://fred.stlouisfed.org/release?rid=192"
     },
     {
       "date": "2026-11-06",
@@ -928,9 +919,28 @@ window.MARKET_CALENDAR = {
             "change": "-0.7ポイント",
             "firstObserved": "5.2%",
             "revisions": []
+          },
+          {
+            "label": "売上高",
+            "current": "1867.57億ドル",
+            "previous": "1861.00億ドル",
+            "change": "+6.57億ドル"
+          },
+          {
+            "label": "純利益",
+            "current": "49.45億ドル",
+            "previous": "63.66億ドル",
+            "change": "-14.21億ドル"
+          },
+          {
+            "label": "希薄化後EPS",
+            "current": "0.62ドル",
+            "previous": "0.80ドル",
+            "change": "-0.18ドル"
           }
         ],
-        "consensusAvailable": false
+        "consensusAvailable": false,
+        "filingUrl": "https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-26-000174/wmt-20261031.htm"
       }
     },
     {
@@ -989,15 +999,6 @@ window.MARKET_CALENDAR = {
           }
         ]
       }
-    },
-    {
-      "date": "2026-11-26",
-      "time": "終日",
-      "title": "Thanksgiving Day",
-      "category": "休場",
-      "region": "NYSE",
-      "detail": "取引所の現地日付",
-      "url": "https://www.nyse.com/trade/hours-calendars"
     },
     {
       "date": "2026-12-02",
@@ -1061,10 +1062,112 @@ window.MARKET_CALENDAR = {
       "region": "NYSE",
       "detail": "取引所の現地日付",
       "url": "https://www.nyse.com/trade/hours-calendars"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "終日",
+      "title": "New Year’s Day",
+      "category": "休場",
+      "region": "NYSE",
+      "detail": "取引所の現地日付",
+      "url": "https://www.nyse.com/trade/hours-calendars"
+    },
+    {
+      "date": "2027-01-18",
+      "time": "終日",
+      "title": "Martin Luther King, Jr. Day",
+      "category": "休場",
+      "region": "NYSE",
+      "detail": "取引所の現地日付",
+      "url": "https://www.nyse.com/trade/hours-calendars"
     }
   ],
   "analystTrends": [],
   "news": [
+    {
+      "title": "Construction Spending",
+      "url": "https://www.census.gov/construction/c30/c30index.html",
+      "publisher": "U.S. Census Bureau",
+      "date": "2026-12-02T00:00:00+09:00"
+    },
+    {
+      "title": "Hawaii imports fuel to supplement its lone oil refinery",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+      "publisher": "EIA",
+      "date": "2026-12-01T23:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の基準値段等：ＳＭＴ　ＥＴＦ円金利フィクスト・グリッド（１０年固定金利払い／ＯＴＣスワップ型）（コード684A）",
+      "url": "https://www.jpx.co.jp/news/1030/20261201-04.html",
+      "publisher": "JPX",
+      "date": "2026-12-01T18:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の基準値段等：iFreeETF FANG+レバレッジ（OTCスワップ型）（コード683A）",
+      "url": "https://www.jpx.co.jp/news/1030/20261201-03.html",
+      "publisher": "JPX",
+      "date": "2026-12-01T18:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の基準値段等：半導体ブル2倍ETF（OTCスワップ型）（コード682A）",
+      "url": "https://www.jpx.co.jp/news/1030/20261201-02.html",
+      "publisher": "JPX",
+      "date": "2026-12-01T18:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の基準値段等：iシェアーズ　米国成長株式 キャピタル ＆ プレミアムインカム アクティブ ETF （コード675A）",
+      "url": "https://www.jpx.co.jp/news/1030/20261201-01.html",
+      "publisher": "JPX",
+      "date": "2026-12-01T18:00:00+09:00"
+    },
+    {
+      "title": "Piero Cipollone: Interview with The Banker",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "publisher": "ECB",
+      "date": "2026-12-01T17:00:00+09:00"
+    },
+    {
+      "title": "債券市場サーベイ（2026年11月調査）",
+      "url": "https://www.boj.or.jp/paym/bond/bond_list/bond2611.pdf",
+      "publisher": "日本銀行",
+      "date": "2026-12-01T16:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場の承認（ETF）：iFreeETF 日本債券インデックス（DBI総合）（大和アセットマネジメント）",
+      "url": "https://www.jpx.co.jp/news/1070/20261201.html",
+      "publisher": "JPX",
+      "date": "2026-12-01T16:00:00+09:00"
+    },
+    {
+      "title": "【記者会見】植田総裁（名古屋、11月30日分）",
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf",
+      "publisher": "日本銀行",
+      "date": "2026-12-01T14:10:00+09:00"
+    },
+    {
+      "title": "日・韓国間の二国間通貨スワップ契約の更新",
+      "url": "https://www.boj.or.jp/intl_finance/cooperate/coop261201a.pdf",
+      "publisher": "日本銀行",
+      "date": "2026-12-01T14:00:00+09:00"
+    },
+    {
+      "title": "日銀当座預金増減要因と金融調節（11月実績）",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/juqf/juqf11.xlsx",
+      "publisher": "日本銀行",
+      "date": "2026-12-01T13:00:00+09:00"
+    },
+    {
+      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+      "publisher": "ECB",
+      "date": "2026-11-30T23:30:00+09:00"
+    },
+    {
+      "title": "California is a large and changing fuel market",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
+      "publisher": "EIA",
+      "date": "2026-11-30T23:00:00+09:00"
+    },
     {
       "title": "[東証]監理銘柄（確認中）の指定：（株）壱番屋",
       "url": "https://www.jpx.co.jp/news/1023/20261130-13.html",
@@ -1094,24 +1197,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
       "publisher": "日本銀行",
       "date": "2026-11-30T17:00:00+09:00"
-    },
-    {
-      "title": "[東証]監理銘柄（確認中）の指定：（株）データホライゾン",
-      "url": "https://www.jpx.co.jp/news/1023/20261130-12.html",
-      "publisher": "JPX",
-      "date": "2026-11-30T16:10:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場の承認（ETF）：AmovaETF 日経商社株トップ10（アモーヴァ・アセットマネジメント）",
-      "url": "https://www.jpx.co.jp/news/1070/20261130.html",
-      "publisher": "JPX",
-      "date": "2026-11-30T16:00:00+09:00"
-    },
-    {
-      "title": "[東証]上場廃止等の決定：アスミホールディングス（株）",
-      "url": "https://www.jpx.co.jp/news/1021/20261130-18.html",
-      "publisher": "JPX",
-      "date": "2026-11-30T12:15:00+09:00"
     },
     {
       "title": "決済動向（10月）",
@@ -1174,46 +1259,10 @@ window.MARKET_CALENDAR = {
       "date": "2026-11-27T18:00:00+09:00"
     },
     {
-      "title": "[東証]新規上場日の基準値段等：ＮＥＸＴ ＦＵＮＤＳ ＣＳＯＰ 中国ＡＩ関連株（香港上場）指数連動型上場投信（コード671A）",
-      "url": "https://www.jpx.co.jp/news/1030/20261127-02.html",
-      "publisher": "JPX",
-      "date": "2026-11-27T18:00:00+09:00"
-    },
-    {
-      "title": "[東証]上場廃止等の決定：（株）ＪＰＭＣ",
-      "url": "https://www.jpx.co.jp/news/1023/20261127-11.html",
-      "publisher": "JPX",
-      "date": "2026-11-27T16:10:00+09:00"
-    },
-    {
-      "title": "【記者会見】田村審議委員（山梨、11月26日分）",
-      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261127a.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-11-27T16:00:00+09:00"
-    },
-    {
-      "title": "【講演】神山理事「デジタルマネーと決済：新たなパラダイムへの移行」（IMF MCM-OAP Seminar in Tokyo）",
-      "url": "https://www.boj.or.jp/about/press/koen_2026/ko261127a.htm",
-      "publisher": "日本銀行",
-      "date": "2026-11-27T10:15:00+09:00"
-    },
-    {
       "title": "Meeting of 28-29 October 2026",
       "url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
       "publisher": "ECB",
       "date": "2026-11-26T21:30:00+09:00"
-    },
-    {
-      "title": "金融安定理事会による「グローバルなシステム上重要な銀行（G-SIB）の2026年リスト」の公表について",
-      "url": "https://www.boj.or.jp/finsys/intlact_fs/kisei/kis261126a.htm",
-      "publisher": "日本銀行",
-      "date": "2026-11-26T17:00:00+09:00"
-    },
-    {
-      "title": "令和8年度上半期末の日本銀行保有外貨資産の残高",
-      "url": "https://www.boj.or.jp/statistics/boj/other/other_gai/gai2609.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-11-26T16:10:00+09:00"
     },
     {
       "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
@@ -1258,12 +1307,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-11-25T22:30:00+09:00"
     },
     {
-      "title": "Card payments edge past cash in shops; euro area consumers want both",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
-      "publisher": "ECB",
-      "date": "2026-11-25T19:00:00+09:00"
-    },
-    {
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "date": "2026-11-25T04:00:00+09:00"
@@ -1273,12 +1316,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
       "publisher": "EIA",
       "date": "2026-11-24T23:00:00+09:00"
-    },
-    {
-      "title": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
-      "publisher": "ECB",
-      "date": "2026-11-24T20:00:00+09:00"
     },
     {
       "title": "SEC Issues Proposal to Restructure the Consolidated Audit Trail",
@@ -1346,12 +1383,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-11-18T22:30:00+09:00"
     },
     {
-      "title": "Manufacturing and Trade Inventories and Sales",
-      "url": "https://www.census.gov/mtis/index.html",
-      "publisher": "U.S. Census Bureau",
-      "date": "2026-11-18T00:00:00+09:00"
-    },
-    {
       "title": "How does EIA account for small differences between energy supply and demand data?",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68464",
       "publisher": "EIA",
@@ -1376,21 +1407,9 @@ window.MARKET_CALENDAR = {
       "date": "2026-11-14T01:57:00+09:00"
     },
     {
-      "title": "Hydropower generation in the Southwest fell to record lows this summer",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68445",
-      "publisher": "EIA",
-      "date": "2026-11-13T23:00:00+09:00"
-    },
-    {
       "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
       "date": "2026-11-13T02:45:00+09:00"
-    },
-    {
-      "title": "EIA forecasts Alaskan crude oil production to grow 13% in 2027",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68444",
-      "publisher": "EIA",
-      "date": "2026-11-12T23:00:00+09:00"
     },
     {
       "title": "SEC Announces Enforcement Annual Results for Fiscal Year 2026",
@@ -1600,6 +1619,13 @@ window.MARKET_CALENDAR = {
       "publisher": "Walmart公式IR",
       "quarters": [
         {
+          "period": "2026-10-31",
+          "url": "https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-26-000174/wmt-20261031.htm",
+          "revenue": 186757000000.0,
+          "netIncome": 4945000000.0,
+          "eps": 0.62
+        },
+        {
           "period": "2026-07-31",
           "url": "https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-26-000154/wmt-20260731.htm",
           "revenue": 186100000000.0,
@@ -1619,13 +1645,6 @@ window.MARKET_CALENDAR = {
           "revenue": 177769000000.0,
           "netIncome": 6143000000.0,
           "eps": 0.77
-        },
-        {
-          "period": "2025-07-31",
-          "url": "https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-25-000137/wmt-20250731.htm",
-          "revenue": 175750000000.0,
-          "netIncome": 7026000000.0,
-          "eps": 0.88
         }
       ]
     },
@@ -2171,10 +2190,6 @@ window.MARKET_CALENDAR = {
       "unit": "円／ドル",
       "history": [
         {
-          "date": "2026-10-08",
-          "price": 158.33
-        },
-        {
           "date": "2026-10-09",
           "price": 158.34
         },
@@ -2289,6 +2304,10 @@ window.MARKET_CALENDAR = {
         {
           "date": "2026-11-20",
           "price": 158.76
+        },
+        {
+          "date": "2026-11-23",
+          "price": 159.28
         }
       ],
       "url": "https://fred.stlouisfed.org/series/DEXJPUS"
@@ -2298,10 +2317,6 @@ window.MARKET_CALENDAR = {
       "name": "米国10年国債利回り",
       "unit": "%",
       "history": [
-        {
-          "date": "2026-10-14",
-          "price": 5.19
-        },
         {
           "date": "2026-10-15",
           "price": 5.1
@@ -2417,6 +2432,10 @@ window.MARKET_CALENDAR = {
         {
           "date": "2026-11-25",
           "price": 4.85
+        },
+        {
+          "date": "2026-11-27",
+          "price": 4.94
         }
       ],
       "url": "https://fred.stlouisfed.org/series/DGS10"
@@ -2426,22 +2445,6 @@ window.MARKET_CALENDAR = {
       "name": "FRB貿易加重ドル指数",
       "unit": "指数（2006年1月＝100）",
       "history": [
-        {
-          "date": "2026-10-08",
-          "price": 121.4469
-        },
-        {
-          "date": "2026-10-09",
-          "price": 121.6023
-        },
-        {
-          "date": "2026-10-13",
-          "price": 121.4433
-        },
-        {
-          "date": "2026-10-14",
-          "price": 122.0037
-        },
         {
           "date": "2026-10-15",
           "price": 121.5693
@@ -2545,6 +2548,22 @@ window.MARKET_CALENDAR = {
         {
           "date": "2026-11-20",
           "price": 123.5978
+        },
+        {
+          "date": "2026-11-23",
+          "price": 124.0404
+        },
+        {
+          "date": "2026-11-24",
+          "price": 123.9998
+        },
+        {
+          "date": "2026-11-25",
+          "price": 124.1034
+        },
+        {
+          "date": "2026-11-27",
+          "price": 123.9881
         }
       ],
       "url": "https://fred.stlouisfed.org/series/DTWEXBGS"
