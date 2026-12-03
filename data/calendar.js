@@ -1,5 +1,5 @@
 window.MARKET_CALENDAR = {
-  "updatedAt": "2026-12-02T04:34:02+09:00",
+  "updatedAt": "2026-12-03T09:42:28+09:00",
   "coverage": [
     "2026-12-01",
     "2027-01-31"
@@ -1085,6 +1085,120 @@ window.MARKET_CALENDAR = {
   "analystTrends": [],
   "news": [
     {
+      "title": "日銀当座預金増減要因（12月見込み）",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/juqp/juqp2612.xlsx",
+      "publisher": "日本銀行",
+      "date": "2026-12-03T08:50:00+09:00"
+    },
+    {
+      "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+      "publisher": "SEC",
+      "date": "2026-12-03T03:15:00+09:00"
+    },
+    {
+      "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+      "publisher": "ECB",
+      "date": "2026-12-03T02:30:00+09:00"
+    },
+    {
+      "title": "Philip R. Lane: Interview with Die Zeit",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+      "publisher": "ECB",
+      "date": "2026-12-03T01:00:00+09:00"
+    },
+    {
+      "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+      "publisher": "ECB",
+      "date": "2026-12-03T00:00:00+09:00"
+    },
+    {
+      "title": "Nevada relies on neighboring states for its transport fuels",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
+      "publisher": "EIA",
+      "date": "2026-12-02T23:00:00+09:00"
+    },
+    {
+      "title": "GDP by County and Personal Income by County, 2025",
+      "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+      "date": "2026-12-02T22:30:00+09:00",
+      "publisher": "BEA"
+    },
+    {
+      "title": "ECB publishes new digital euro progress report",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+      "publisher": "ECB",
+      "date": "2026-12-02T18:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の基準値段等：ＭＡＸＩＳ日本国債上場投信（コード689A）",
+      "url": "https://www.jpx.co.jp/news/1030/20261202-02.html",
+      "publisher": "JPX",
+      "date": "2026-12-02T18:00:00+09:00"
+    },
+    {
+      "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+      "publisher": "ECB",
+      "date": "2026-12-02T17:40:00+09:00"
+    },
+    {
+      "title": "日本銀行が保有する国債の銘柄別残高",
+      "url": "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+      "publisher": "日本銀行",
+      "date": "2026-12-02T17:00:00+09:00"
+    },
+    {
+      "title": "日本銀行が受入れている担保の残高（11月末）",
+      "url": "https://www.boj.or.jp/statistics/boj/other/col/col2611.xlsx",
+      "publisher": "日本銀行",
+      "date": "2026-12-02T17:00:00+09:00"
+    },
+    {
+      "title": "[東証]制限値幅の拡大：1銘柄",
+      "url": "https://www.jpx.co.jp/news/1030/20261202-01.html",
+      "publisher": "JPX",
+      "date": "2026-12-02T15:45:00+09:00"
+    },
+    {
+      "title": "[東証]上場廃止等の決定：（株）シード",
+      "url": "https://www.jpx.co.jp/news/1023/20261202-11.html",
+      "publisher": "JPX",
+      "date": "2026-12-02T15:10:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の初値決定前の気配運用について：Ｍ＆Ａロイヤルアドバイザリー（株）",
+      "url": "https://www.jpx.co.jp/news/1031/20261202_01.html",
+      "publisher": "JPX",
+      "date": "2026-12-02T13:00:00+09:00"
+    },
+    {
+      "title": "営業毎旬報告（11月30日現在）",
+      "url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261130.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-02T10:00:00+09:00"
+    },
+    {
+      "title": "貸出約定平均金利（10月）",
+      "url": "https://www.boj.or.jp/statistics/dl/loan/yaku/yaku2610.pdf",
+      "publisher": "日本銀行",
+      "date": "2026-12-02T08:50:00+09:00"
+    },
+    {
+      "title": "マネタリーベース（11月）",
+      "url": "https://www.boj.or.jp/statistics/boj/other/mb/mb.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-02T08:50:00+09:00"
+    },
+    {
+      "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+      "publisher": "SEC",
+      "date": "2026-12-02T06:00:52+09:00"
+    },
+    {
       "title": "Construction Spending",
       "url": "https://www.census.gov/construction/c30/c30index.html",
       "publisher": "U.S. Census Bureau",
@@ -1133,28 +1247,10 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-01T16:00:00+09:00"
     },
     {
-      "title": "[東証]新規上場の承認（ETF）：iFreeETF 日本債券インデックス（DBI総合）（大和アセットマネジメント）",
-      "url": "https://www.jpx.co.jp/news/1070/20261201.html",
-      "publisher": "JPX",
-      "date": "2026-12-01T16:00:00+09:00"
-    },
-    {
       "title": "【記者会見】植田総裁（名古屋、11月30日分）",
       "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf",
       "publisher": "日本銀行",
       "date": "2026-12-01T14:10:00+09:00"
-    },
-    {
-      "title": "日・韓国間の二国間通貨スワップ契約の更新",
-      "url": "https://www.boj.or.jp/intl_finance/cooperate/coop261201a.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-12-01T14:00:00+09:00"
-    },
-    {
-      "title": "日銀当座預金増減要因と金融調節（11月実績）",
-      "url": "https://www.boj.or.jp/statistics/boj/fm/juqf/juqf11.xlsx",
-      "publisher": "日本銀行",
-      "date": "2026-12-01T13:00:00+09:00"
     },
     {
       "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
@@ -1169,64 +1265,10 @@ window.MARKET_CALENDAR = {
       "date": "2026-11-30T23:00:00+09:00"
     },
     {
-      "title": "[東証]監理銘柄（確認中）の指定：（株）壱番屋",
-      "url": "https://www.jpx.co.jp/news/1023/20261130-13.html",
-      "publisher": "JPX",
-      "date": "2026-11-30T19:25:00+09:00"
-    },
-    {
       "title": "Piero Cipollone: Interview with The Asian Banker",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
       "publisher": "ECB",
       "date": "2026-11-30T19:00:00+09:00"
-    },
-    {
-      "title": "[OSE,JPX総研]JPX日経インデックス400及びJPX日経中小型株指数の構成銘柄の除外について",
-      "url": "https://www.jpx.co.jp/news/6030/20261130-01.html",
-      "publisher": "JPX",
-      "date": "2026-11-30T17:45:00+09:00"
-    },
-    {
-      "title": "[東証]上場廃止等の決定：フューチャー（株）",
-      "url": "https://www.jpx.co.jp/news/1023/20261130-11.html",
-      "publisher": "JPX",
-      "date": "2026-11-30T17:10:00+09:00"
-    },
-    {
-      "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2026年10～12月）［日程更新］",
-      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-11-30T17:00:00+09:00"
-    },
-    {
-      "title": "決済動向（10月）",
-      "url": "https://www.boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-11-30T11:00:00+09:00"
-    },
-    {
-      "title": "学生向けコンテスト「第22回　日銀グランプリ」決勝大会の結果について",
-      "url": "https://www.boj.or.jp/about/nichigin_gp/ngp_release/ngp261130.htm",
-      "publisher": "日本銀行",
-      "date": "2026-11-30T11:00:00+09:00"
-    },
-    {
-      "title": "【挨拶】植田総裁「最近の金融経済情勢と金融政策運営」（名古屋）",
-      "url": "https://www.boj.or.jp/about/press/koen_2026/ko261130a.htm",
-      "publisher": "日本銀行",
-      "date": "2026-11-30T10:05:00+09:00"
-    },
-    {
-      "title": "Boris Vujčić: Interview with Kurier",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-      "publisher": "ECB",
-      "date": "2026-11-28T17:00:00+09:00"
-    },
-    {
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "publisher": "ECB",
-      "date": "2026-11-27T23:00:00+09:00"
     },
     {
       "title": "Global electricity generation more than doubled from 2000 to 2025",
@@ -1251,24 +1293,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.census.gov/econ/indicators/index.html",
       "publisher": "U.S. Census Bureau",
       "date": "2026-11-27T22:30:00+09:00"
-    },
-    {
-      "title": "ECB Consumer Expectations Survey results – October 2026",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-      "publisher": "ECB",
-      "date": "2026-11-27T18:00:00+09:00"
-    },
-    {
-      "title": "Meeting of 28-29 October 2026",
-      "url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-      "publisher": "ECB",
-      "date": "2026-11-26T21:30:00+09:00"
-    },
-    {
-      "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-      "publisher": "ECB",
-      "date": "2026-11-26T02:30:00+09:00"
     },
     {
       "title": "New Home Sales",
@@ -1383,12 +1407,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-11-18T22:30:00+09:00"
     },
     {
-      "title": "How does EIA account for small differences between energy supply and demand data?",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68464",
-      "publisher": "EIA",
-      "date": "2026-11-17T23:00:00+09:00"
-    },
-    {
       "title": "HD 決算発表 · 売上高 434億ドル・希薄化後EPS 3.72ドル",
       "url": "https://ir.homedepot.com/news-releases/2026/11-17-2026-110221331",
       "date": "2026-11-17",
@@ -1418,12 +1436,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-11-11T01:15:35+09:00"
     },
     {
-      "title": "SEC Adopts Amendments to Update Definitions of Small Entity for Investment Companies and Investment Advisers",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-112-sec-adopts-amendments-update-definitions-small-entity-investment-companies-investment-advisers",
-      "publisher": "SEC",
-      "date": "2026-11-05T01:28:00+09:00"
-    },
-    {
       "title": "U.S. International Trade in Goods and Services, September 2026",
       "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-september-2026",
       "date": "2026-11-04T22:30:00+09:00",
@@ -1434,12 +1446,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/",
       "date": "2026-11-02",
       "publisher": "Apple公式Newsroom"
-    },
-    {
-      "title": "SEC Issues Exemptive Relief from Treasury Clearing Requirements for Certain Inter-Affiliate and Non-U.S. Repo Transactions",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-111-sec-issues-exemptive-relief-treasury-clearing-requirements-certain-inter-affiliate-non-us-repo",
-      "publisher": "SEC",
-      "date": "2026-10-31T04:30:00+09:00"
     },
     {
       "title": "Personal Income and Outlays, September 2026",
@@ -1536,12 +1542,6 @@ window.MARKET_CALENDAR = {
       "title": "Personal Income and Outlays, May 2026",
       "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-may-2026",
       "date": "2026-06-25T21:30:00+09:00",
-      "publisher": "BEA"
-    },
-    {
-      "title": "New Foreign Direct Investment in the United States, 2025",
-      "url": "https://www.bea.gov/news/2026/new-foreign-direct-investment-united-states-2025",
-      "date": "2026-06-10T21:30:00+09:00",
       "publisher": "BEA"
     },
     {
@@ -1804,22 +1804,6 @@ window.MARKET_CALENDAR = {
       "unit": "ドル／バレル",
       "history": [
         {
-          "date": "2026-10-14",
-          "price": 96.34
-        },
-        {
-          "date": "2026-10-15",
-          "price": 104.71
-        },
-        {
-          "date": "2026-10-16",
-          "price": 108.21
-        },
-        {
-          "date": "2026-10-19",
-          "price": 110.01
-        },
-        {
           "date": "2026-10-20",
           "price": 107.89
         },
@@ -1922,6 +1906,22 @@ window.MARKET_CALENDAR = {
         {
           "date": "2026-11-24",
           "price": 82.24
+        },
+        {
+          "date": "2026-11-25",
+          "price": 84.02
+        },
+        {
+          "date": "2026-11-27",
+          "price": 83.44
+        },
+        {
+          "date": "2026-11-30",
+          "price": 82.77
+        },
+        {
+          "date": "2026-12-01",
+          "price": 86.72
         }
       ],
       "url": "https://fred.stlouisfed.org/series/DCOILWTICO"
@@ -1931,26 +1931,6 @@ window.MARKET_CALENDAR = {
       "name": "ブレント原油",
       "unit": "ドル／バレル",
       "history": [
-        {
-          "date": "2026-10-14",
-          "price": 126.55
-        },
-        {
-          "date": "2026-10-15",
-          "price": 126.35
-        },
-        {
-          "date": "2026-10-16",
-          "price": 119.33
-        },
-        {
-          "date": "2026-10-19",
-          "price": 118.82
-        },
-        {
-          "date": "2026-10-20",
-          "price": 115.22
-        },
         {
           "date": "2026-10-21",
           "price": 117.37
@@ -2050,6 +2030,26 @@ window.MARKET_CALENDAR = {
         {
           "date": "2026-11-24",
           "price": 91.8
+        },
+        {
+          "date": "2026-11-25",
+          "price": 96.11
+        },
+        {
+          "date": "2026-11-26",
+          "price": 98.14
+        },
+        {
+          "date": "2026-11-27",
+          "price": 99.91
+        },
+        {
+          "date": "2026-11-30",
+          "price": 99.13
+        },
+        {
+          "date": "2026-12-01",
+          "price": 98.28
         }
       ],
       "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
@@ -2059,22 +2059,6 @@ window.MARKET_CALENDAR = {
       "name": "ヘンリーハブ天然ガス",
       "unit": "ドル／MMBtu",
       "history": [
-        {
-          "date": "2026-10-14",
-          "price": 3.22
-        },
-        {
-          "date": "2026-10-15",
-          "price": 3.3
-        },
-        {
-          "date": "2026-10-16",
-          "price": 3.22
-        },
-        {
-          "date": "2026-10-19",
-          "price": 3.28
-        },
         {
           "date": "2026-10-20",
           "price": 3.1
@@ -2178,6 +2162,22 @@ window.MARKET_CALENDAR = {
         {
           "date": "2026-11-24",
           "price": 3.3
+        },
+        {
+          "date": "2026-11-25",
+          "price": 3.29
+        },
+        {
+          "date": "2026-11-27",
+          "price": 3.29
+        },
+        {
+          "date": "2026-11-30",
+          "price": 3.1
+        },
+        {
+          "date": "2026-12-01",
+          "price": 3.14
         }
       ],
       "url": "https://fred.stlouisfed.org/series/DHHNGSP"
@@ -2318,14 +2318,6 @@ window.MARKET_CALENDAR = {
       "unit": "%",
       "history": [
         {
-          "date": "2026-10-15",
-          "price": 5.1
-        },
-        {
-          "date": "2026-10-16",
-          "price": 5.09
-        },
-        {
           "date": "2026-10-19",
           "price": 5.15
         },
@@ -2436,6 +2428,14 @@ window.MARKET_CALENDAR = {
         {
           "date": "2026-11-27",
           "price": 4.94
+        },
+        {
+          "date": "2026-11-30",
+          "price": 4.93
+        },
+        {
+          "date": "2026-12-01",
+          "price": 5.06
         }
       ],
       "url": "https://fred.stlouisfed.org/series/DGS10"
