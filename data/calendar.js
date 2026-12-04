@@ -1,5 +1,5 @@
 window.MARKET_CALENDAR = {
-  "updatedAt": "2026-12-03T09:42:28+09:00",
+  "updatedAt": "2026-12-04T12:20:11+09:00",
   "coverage": [
     "2026-12-01",
     "2027-01-31"
@@ -1085,6 +1085,36 @@ window.MARKET_CALENDAR = {
   "analystTrends": [],
   "news": [
     {
+      "title": "[OSE]国債先物における受渡適格銘柄及び交換比率一覧表の更新",
+      "url": "https://www.jpx.co.jp/derivatives/products/jgb/jgb-futures/02.html",
+      "publisher": "JPX",
+      "date": "2026-12-04T09:00:00+09:00"
+    },
+    {
+      "title": "Manufacturers' Shipments, Inventories, and Orders",
+      "url": "https://www.census.gov/manufacturing/m3/",
+      "publisher": "U.S. Census Bureau",
+      "date": "2026-12-04T00:00:00+09:00"
+    },
+    {
+      "title": "Natural gas generation set summer record as renewables gained market share",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+      "publisher": "EIA",
+      "date": "2026-12-03T23:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の基準値段等：Ｏｎｅ ＥＴＦ 円建て社債（コード685A）",
+      "url": "https://www.jpx.co.jp/news/1030/20261203-02.html",
+      "publisher": "JPX",
+      "date": "2026-12-03T18:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の呼値の単位：iシェアーズ　日本株 半導体メーカー トップ 10 ETF （MSCI）（コード690A）等10銘柄",
+      "url": "https://www.jpx.co.jp/news/1030/20261203-01.html",
+      "publisher": "JPX",
+      "date": "2026-12-03T16:00:00+09:00"
+    },
+    {
       "title": "日銀当座預金増減要因（12月見込み）",
       "url": "https://www.boj.or.jp/statistics/boj/fm/juqp/juqp2612.xlsx",
       "publisher": "日本銀行",
@@ -1213,24 +1243,6 @@ window.MARKET_CALENDAR = {
     {
       "title": "[東証]新規上場日の基準値段等：ＳＭＴ　ＥＴＦ円金利フィクスト・グリッド（１０年固定金利払い／ＯＴＣスワップ型）（コード684A）",
       "url": "https://www.jpx.co.jp/news/1030/20261201-04.html",
-      "publisher": "JPX",
-      "date": "2026-12-01T18:00:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の基準値段等：iFreeETF FANG+レバレッジ（OTCスワップ型）（コード683A）",
-      "url": "https://www.jpx.co.jp/news/1030/20261201-03.html",
-      "publisher": "JPX",
-      "date": "2026-12-01T18:00:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の基準値段等：半導体ブル2倍ETF（OTCスワップ型）（コード682A）",
-      "url": "https://www.jpx.co.jp/news/1030/20261201-02.html",
-      "publisher": "JPX",
-      "date": "2026-12-01T18:00:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の基準値段等：iシェアーズ　米国成長株式 キャピタル ＆ プレミアムインカム アクティブ ETF （コード675A）",
-      "url": "https://www.jpx.co.jp/news/1030/20261201-01.html",
       "publisher": "JPX",
       "date": "2026-12-01T18:00:00+09:00"
     },
@@ -1393,18 +1405,6 @@ window.MARKET_CALENDAR = {
       "url": "https://corporate.walmart.com/news/2026/11/walmart-releases-q3-fy27-earnings",
       "date": "2026-11-19",
       "publisher": "Walmart公式IR"
-    },
-    {
-      "title": "U.S. natural gas inventories end injection season above normal levels",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68484",
-      "publisher": "EIA",
-      "date": "2026-11-18T23:00:00+09:00"
-    },
-    {
-      "title": "New Residential Construction",
-      "url": "https://www.census.gov/construction/nrc/index.html",
-      "publisher": "U.S. Census Bureau",
-      "date": "2026-11-18T22:30:00+09:00"
     },
     {
       "title": "HD 決算発表 · 売上高 434億ドル・希薄化後EPS 3.72ドル",
@@ -2318,10 +2318,6 @@ window.MARKET_CALENDAR = {
       "unit": "%",
       "history": [
         {
-          "date": "2026-10-19",
-          "price": 5.15
-        },
-        {
           "date": "2026-10-20",
           "price": 5.12
         },
@@ -2436,6 +2432,10 @@ window.MARKET_CALENDAR = {
         {
           "date": "2026-12-01",
           "price": 5.06
+        },
+        {
+          "date": "2026-12-02",
+          "price": 5.07
         }
       ],
       "url": "https://fred.stlouisfed.org/series/DGS10"
