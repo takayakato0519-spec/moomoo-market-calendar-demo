@@ -1,5 +1,5 @@
 window.MARKET_CALENDAR = {
-  "updatedAt": "2026-12-04T12:20:11+09:00",
+  "updatedAt": "2026-12-05T19:54:43+09:00",
   "coverage": [
     "2026-12-01",
     "2027-01-31"
@@ -754,14 +754,21 @@ window.MARKET_CALENDAR = {
       "result": {
         "url": "https://www.bls.gov/news.release/archives/empsit_11062026.htm",
         "publishedAt": "2026-11-06T22:30:00+09:00",
-        "summary": "2026年10月分 · 非農業部門雇用者数 前月比 +165,000人・失業率 4.1％（BLS公表系列から計算、改定を含む）",
+        "summary": "2026年10月分 · 非農業部門雇用者数 前月比 +144,000人・失業率 4.1％（BLS公表系列から計算、改定を含む）",
         "metrics": [
           {
             "label": "非農業部門雇用者数 前月差",
-            "current": "+165,000人",
-            "previous": "+60,000人",
+            "current": "+144,000人",
+            "previous": "+3,000人",
+            "initialRelease": "+165,000人",
+            "revisionSource": "https://fred.stlouisfed.org/series/PAYEMS",
             "firstObserved": "+165,000人",
-            "revisions": []
+            "revisions": [
+              {
+                "at": "2026-12-05T19:54:43+09:00",
+                "value": "+144,000人"
+              }
+            ]
           },
           {
             "label": "失業率",
@@ -1016,7 +1023,25 @@ window.MARKET_CALENDAR = {
       "category": "経済指標",
       "region": "米国",
       "detail": "FRED公表カレンダー",
-      "url": "https://fred.stlouisfed.org/release?rid=50"
+      "url": "https://fred.stlouisfed.org/release?rid=50",
+      "result": {
+        "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+        "publishedAt": "2026-12-04T22:30:00+09:00",
+        "summary": "2026年11月分 · 非農業部門雇用者数 前月比 -6,000人・失業率 4.0％（BLS公表系列から計算、改定を含む）",
+        "metrics": [
+          {
+            "label": "非農業部門雇用者数 前月差",
+            "current": "-6,000人",
+            "previous": "+144,000人"
+          },
+          {
+            "label": "失業率",
+            "current": "4.0%",
+            "previous": "4.1%",
+            "change": "-0.1ポイント"
+          }
+        ]
+      }
     },
     {
       "date": "2026-12-10",
@@ -1084,6 +1109,36 @@ window.MARKET_CALENDAR = {
   ],
   "analystTrends": [],
   "news": [
+    {
+      "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+      "publisher": "SEC",
+      "date": "2026-12-04T22:55:00+09:00"
+    },
+    {
+      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "publisher": "ECB",
+      "date": "2026-12-04T22:00:00+09:00"
+    },
+    {
+      "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+      "publisher": "SEC",
+      "date": "2026-12-04T20:47:02+09:00"
+    },
+    {
+      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "publisher": "ECB",
+      "date": "2026-12-04T17:15:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の初値決定前の気配運用について：（株）Ｇｉｎｚａ",
+      "url": "https://www.jpx.co.jp/news/1031/20261204_01.html",
+      "publisher": "JPX",
+      "date": "2026-12-04T13:00:00+09:00"
+    },
     {
       "title": "[OSE]国債先物における受渡適格銘柄及び交換比率一覧表の更新",
       "url": "https://www.jpx.co.jp/derivatives/products/jgb/jgb-futures/02.html",
@@ -1241,12 +1296,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-01T23:00:00+09:00"
     },
     {
-      "title": "[東証]新規上場日の基準値段等：ＳＭＴ　ＥＴＦ円金利フィクスト・グリッド（１０年固定金利払い／ＯＴＣスワップ型）（コード684A）",
-      "url": "https://www.jpx.co.jp/news/1030/20261201-04.html",
-      "publisher": "JPX",
-      "date": "2026-12-01T18:00:00+09:00"
-    },
-    {
       "title": "Piero Cipollone: Interview with The Banker",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
       "publisher": "ECB",
@@ -1265,22 +1314,10 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-01T14:10:00+09:00"
     },
     {
-      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-      "publisher": "ECB",
-      "date": "2026-11-30T23:30:00+09:00"
-    },
-    {
       "title": "California is a large and changing fuel market",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
       "publisher": "EIA",
       "date": "2026-11-30T23:00:00+09:00"
-    },
-    {
-      "title": "Piero Cipollone: Interview with The Asian Banker",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-      "publisher": "ECB",
-      "date": "2026-11-30T19:00:00+09:00"
     },
     {
       "title": "Global electricity generation more than doubled from 2000 to 2025",
@@ -1419,21 +1456,9 @@ window.MARKET_CALENDAR = {
       "publisher": "NVIDIA公式Newsroom"
     },
     {
-      "title": "SEC Proposes Executive and Director Compensation Disclosure Reforms",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-114-sec-proposes-executive-director-compensation-disclosure-reforms",
-      "publisher": "SEC",
-      "date": "2026-11-14T01:57:00+09:00"
-    },
-    {
       "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
       "date": "2026-11-13T02:45:00+09:00"
-    },
-    {
-      "title": "SEC Announces Enforcement Annual Results for Fiscal Year 2026",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-113-sec-announces-enforcement-annual-results-fiscal-year-2026",
-      "publisher": "SEC",
-      "date": "2026-11-11T01:15:35+09:00"
     },
     {
       "title": "U.S. International Trade in Goods and Services, September 2026",
@@ -2318,10 +2343,6 @@ window.MARKET_CALENDAR = {
       "unit": "%",
       "history": [
         {
-          "date": "2026-10-20",
-          "price": 5.12
-        },
-        {
           "date": "2026-10-21",
           "price": 5.13
         },
@@ -2436,6 +2457,10 @@ window.MARKET_CALENDAR = {
         {
           "date": "2026-12-02",
           "price": 5.07
+        },
+        {
+          "date": "2026-12-03",
+          "price": 5.08
         }
       ],
       "url": "https://fred.stlouisfed.org/series/DGS10"
