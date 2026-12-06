@@ -1,44 +1,10 @@
 window.MARKET_CALENDAR = {
-  "updatedAt": "2026-12-05T19:54:43+09:00",
+  "updatedAt": "2026-12-06T19:33:53+09:00",
   "coverage": [
     "2026-12-01",
     "2027-01-31"
   ],
   "events": [
-    {
-      "date": "2026-04-29",
-      "time": "",
-      "title": "MSFT 決算発表",
-      "category": "決算",
-      "region": "米国",
-      "detail": "企業公式IR・現地日付",
-      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q3/press-release-webcast",
-      "result": {
-        "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q3/press-release-webcast",
-        "publishedAt": "2026-04-29",
-        "summary": "2026-03-31終了四半期",
-        "metrics": [
-          {
-            "label": "売上高",
-            "current": "828.86億ドル",
-            "previous": "812.73億ドル",
-            "change": "+16.13億ドル"
-          },
-          {
-            "label": "純利益",
-            "current": "317.78億ドル",
-            "previous": "384.58億ドル",
-            "change": "-66.80億ドル"
-          },
-          {
-            "label": "希薄化後EPS",
-            "current": "4.27ドル",
-            "previous": "5.16ドル",
-            "change": "-0.89ドル"
-          }
-        ]
-      }
-    },
     {
       "date": "2026-04-30",
       "time": "",
@@ -1032,12 +998,16 @@ window.MARKET_CALENDAR = {
           {
             "label": "非農業部門雇用者数 前月差",
             "current": "-6,000人",
-            "previous": "+144,000人"
+            "previous": "+144,000人",
+            "firstObserved": "-6,000人",
+            "revisions": []
           },
           {
             "label": "失業率",
             "current": "4.0%",
             "previous": "4.1%",
+            "firstObserved": "4.0%",
+            "revisions": [],
             "change": "-0.1ポイント"
           }
         ]
@@ -1592,12 +1562,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.apple.com/newsroom/2026/04/apple-reports-second-quarter-results/",
       "date": "2026-04-30",
       "publisher": "Apple公式Newsroom"
-    },
-    {
-      "title": "MSFT 決算発表 · 2026-03-31終了四半期",
-      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q3/press-release-webcast",
-      "date": "2026-04-29",
-      "publisher": "Microsoft公式IR"
     }
   ],
   "fundamentals": [
