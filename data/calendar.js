@@ -1,44 +1,10 @@
 window.MARKET_CALENDAR = {
-  "updatedAt": "2026-12-06T19:33:53+09:00",
+  "updatedAt": "2026-12-07T20:45:35+09:00",
   "coverage": [
     "2026-12-01",
     "2027-01-31"
   ],
   "events": [
-    {
-      "date": "2026-04-30",
-      "time": "",
-      "title": "AAPL 決算発表",
-      "category": "決算",
-      "region": "米国",
-      "detail": "企業公式IR・現地日付",
-      "url": "https://www.apple.com/newsroom/2026/04/apple-reports-second-quarter-results/",
-      "result": {
-        "url": "https://www.apple.com/newsroom/2026/04/apple-reports-second-quarter-results/",
-        "publishedAt": "2026-04-30",
-        "summary": "2026-03-28終了四半期",
-        "metrics": [
-          {
-            "label": "売上高",
-            "current": "1111.84億ドル",
-            "previous": "1437.56億ドル",
-            "change": "-325.72億ドル"
-          },
-          {
-            "label": "純利益",
-            "current": "295.78億ドル",
-            "previous": "420.97億ドル",
-            "change": "-125.19億ドル"
-          },
-          {
-            "label": "希薄化後EPS",
-            "current": "2.01ドル",
-            "previous": "2.84ドル",
-            "change": "-0.83ドル"
-          }
-        ]
-      }
-    },
     {
       "date": "2026-05-19",
       "time": "",
@@ -1080,6 +1046,60 @@ window.MARKET_CALENDAR = {
   "analystTrends": [],
   "news": [
     {
+      "title": "バーゼル銀行監督委員会による市中協議文書「技術的改訂―各種の技術的改訂」の公表について",
+      "url": "https://www.boj.or.jp/finsys/intlact_fs/kisei/kis261207a.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-07T17:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場の承認（TOKYO PRO Market）：（株）ＭＡＣオフィス",
+      "url": "https://www.jpx.co.jp/equities/products/tpm/issues/index.html",
+      "publisher": "JPX",
+      "date": "2026-12-07T16:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の呼値の単位：ニッセイＥＴＦ 日経高配当株３０（コード714A）",
+      "url": "https://www.jpx.co.jp/news/1030/20261207-01.html",
+      "publisher": "JPX",
+      "date": "2026-12-07T16:00:00+09:00"
+    },
+    {
+      "title": "コール市場残高（11月）",
+      "url": "https://www.boj.or.jp/statistics/market/short/call/call.xlsx",
+      "publisher": "日本銀行",
+      "date": "2026-12-07T15:00:00+09:00"
+    },
+    {
+      "title": "消費活動指数",
+      "url": "https://www.boj.or.jp/research/research_data/cai/index.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-07T14:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場の承認取消し（プライム市場）：（株）WHI Holdings",
+      "url": "https://www.jpx.co.jp/news/1021/20261207-12.html",
+      "publisher": "JPX",
+      "date": "2026-12-07T12:30:00+09:00"
+    },
+    {
+      "title": "マネタリーベースと日本銀行の取引（11月）",
+      "url": "https://www.boj.or.jp/statistics/boj/other/mbt/mbt2611.pdf",
+      "publisher": "日本銀行",
+      "date": "2026-12-07T08:50:00+09:00"
+    },
+    {
+      "title": "日本銀行の対政府取引（11月）",
+      "url": "https://www.boj.or.jp/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "publisher": "日本銀行",
+      "date": "2026-12-07T08:50:00+09:00"
+    },
+    {
+      "title": "オペレーション（11月）",
+      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "publisher": "日本銀行",
+      "date": "2026-12-07T08:50:00+09:00"
+    },
+    {
       "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
       "publisher": "SEC",
@@ -1206,48 +1226,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-02T17:00:00+09:00"
     },
     {
-      "title": "日本銀行が受入れている担保の残高（11月末）",
-      "url": "https://www.boj.or.jp/statistics/boj/other/col/col2611.xlsx",
-      "publisher": "日本銀行",
-      "date": "2026-12-02T17:00:00+09:00"
-    },
-    {
-      "title": "[東証]制限値幅の拡大：1銘柄",
-      "url": "https://www.jpx.co.jp/news/1030/20261202-01.html",
-      "publisher": "JPX",
-      "date": "2026-12-02T15:45:00+09:00"
-    },
-    {
-      "title": "[東証]上場廃止等の決定：（株）シード",
-      "url": "https://www.jpx.co.jp/news/1023/20261202-11.html",
-      "publisher": "JPX",
-      "date": "2026-12-02T15:10:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の初値決定前の気配運用について：Ｍ＆Ａロイヤルアドバイザリー（株）",
-      "url": "https://www.jpx.co.jp/news/1031/20261202_01.html",
-      "publisher": "JPX",
-      "date": "2026-12-02T13:00:00+09:00"
-    },
-    {
-      "title": "営業毎旬報告（11月30日現在）",
-      "url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261130.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-02T10:00:00+09:00"
-    },
-    {
-      "title": "貸出約定平均金利（10月）",
-      "url": "https://www.boj.or.jp/statistics/dl/loan/yaku/yaku2610.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-12-02T08:50:00+09:00"
-    },
-    {
-      "title": "マネタリーベース（11月）",
-      "url": "https://www.boj.or.jp/statistics/boj/other/mb/mb.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-02T08:50:00+09:00"
-    },
-    {
       "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
       "publisher": "SEC",
@@ -1270,18 +1248,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
       "publisher": "ECB",
       "date": "2026-12-01T17:00:00+09:00"
-    },
-    {
-      "title": "債券市場サーベイ（2026年11月調査）",
-      "url": "https://www.boj.or.jp/paym/bond/bond_list/bond2611.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-12-01T16:00:00+09:00"
-    },
-    {
-      "title": "【記者会見】植田総裁（名古屋、11月30日分）",
-      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-12-01T14:10:00+09:00"
     },
     {
       "title": "California is a large and changing fuel market",
@@ -1556,12 +1522,6 @@ window.MARKET_CALENDAR = {
       "url": "https://ir.homedepot.com/news-releases/2026/05-19-2026-110111934",
       "date": "2026-05-19",
       "publisher": "Home Depot公式IR"
-    },
-    {
-      "title": "AAPL 決算発表 · 2026-03-28終了四半期",
-      "url": "https://www.apple.com/newsroom/2026/04/apple-reports-second-quarter-results/",
-      "date": "2026-04-30",
-      "publisher": "Apple公式Newsroom"
     }
   ],
   "fundamentals": [
