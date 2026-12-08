@@ -1,5 +1,5 @@
 window.MARKET_CALENDAR = {
-  "updatedAt": "2026-12-07T20:45:35+09:00",
+  "updatedAt": "2026-12-08T22:25:58+09:00",
   "coverage": [
     "2026-12-01",
     "2027-01-31"
@@ -1046,6 +1046,78 @@ window.MARKET_CALENDAR = {
   "analystTrends": [],
   "news": [
     {
+      "title": "バーゼル銀行監督委員会によるプレス・リリースの公表について",
+      "url": "https://www.boj.or.jp/finsys/intlact_fs/kisei/kis261208a.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-08T17:00:00+09:00"
+    },
+    {
+      "title": "Philip R. Lane: Interview with Le Monde",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+      "publisher": "ECB",
+      "date": "2026-12-08T16:30:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の呼値の単位：ＳＭＴ　ＥＴＦ日本株式モメンタムファンド（コード715A）",
+      "url": "https://www.jpx.co.jp/news/1030/20261208-01.html",
+      "publisher": "JPX",
+      "date": "2026-12-08T16:00:00+09:00"
+    },
+    {
+      "title": "[東証]改善報告書の徴求及び公表措置：ＡＩストーム（株）",
+      "url": "https://www.jpx.co.jp/news/1023/20261208-11.html",
+      "publisher": "JPX",
+      "date": "2026-12-08T15:30:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の初値決定前の気配運用について：ＮＯＴＡ（株）",
+      "url": "https://www.jpx.co.jp/news/1031/20261208_01.html",
+      "publisher": "JPX",
+      "date": "2026-12-08T13:00:00+09:00"
+    },
+    {
+      "title": "日本銀行やその役職員の関与を装った不審な連絡・勧誘・ウェブサイト・SNSアカウントなどにご注意ください",
+      "url": "https://www.boj.or.jp/about/organization/notice/index.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-08T10:00:00+09:00"
+    },
+    {
+      "title": "貸出・預金動向（11月）",
+      "url": "https://www.boj.or.jp/statistics/dl/depo/kashi/kasi2611.pdf",
+      "publisher": "日本銀行",
+      "date": "2026-12-08T08:50:00+09:00"
+    },
+    {
+      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+      "publisher": "SEC",
+      "date": "2026-12-08T02:58:00+09:00"
+    },
+    {
+      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+      "publisher": "SEC",
+      "date": "2026-12-08T02:09:00+09:00"
+    },
+    {
+      "title": "Quarterly Financial Report",
+      "url": "https://www.census.gov/econ/qfr/",
+      "publisher": "U.S. Census Bureau",
+      "date": "2026-12-08T00:00:00+09:00"
+    },
+    {
+      "title": "Quarterly Financial Report - Retail",
+      "url": "https://www.census.gov/econ/qfr/",
+      "publisher": "U.S. Census Bureau",
+      "date": "2026-12-08T00:00:00+09:00"
+    },
+    {
+      "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "publisher": "EIA",
+      "date": "2026-12-07T23:00:00+09:00"
+    },
+    {
       "title": "バーゼル銀行監督委員会による市中協議文書「技術的改訂―各種の技術的改訂」の公表について",
       "url": "https://www.boj.or.jp/finsys/intlact_fs/kisei/kis261207a.htm",
       "publisher": "日本銀行",
@@ -1090,12 +1162,6 @@ window.MARKET_CALENDAR = {
     {
       "title": "日本銀行の対政府取引（11月）",
       "url": "https://www.boj.or.jp/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-12-07T08:50:00+09:00"
-    },
-    {
-      "title": "オペレーション（11月）",
-      "url": "https://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
       "publisher": "日本銀行",
       "date": "2026-12-07T08:50:00+09:00"
     },
@@ -1148,24 +1214,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-03T23:00:00+09:00"
     },
     {
-      "title": "[東証]新規上場日の基準値段等：Ｏｎｅ ＥＴＦ 円建て社債（コード685A）",
-      "url": "https://www.jpx.co.jp/news/1030/20261203-02.html",
-      "publisher": "JPX",
-      "date": "2026-12-03T18:00:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の呼値の単位：iシェアーズ　日本株 半導体メーカー トップ 10 ETF （MSCI）（コード690A）等10銘柄",
-      "url": "https://www.jpx.co.jp/news/1030/20261203-01.html",
-      "publisher": "JPX",
-      "date": "2026-12-03T16:00:00+09:00"
-    },
-    {
-      "title": "日銀当座預金増減要因（12月見込み）",
-      "url": "https://www.boj.or.jp/statistics/boj/fm/juqp/juqp2612.xlsx",
-      "publisher": "日本銀行",
-      "date": "2026-12-03T08:50:00+09:00"
-    },
-    {
       "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
       "publisher": "SEC",
@@ -1208,22 +1256,10 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-02T18:00:00+09:00"
     },
     {
-      "title": "[東証]新規上場日の基準値段等：ＭＡＸＩＳ日本国債上場投信（コード689A）",
-      "url": "https://www.jpx.co.jp/news/1030/20261202-02.html",
-      "publisher": "JPX",
-      "date": "2026-12-02T18:00:00+09:00"
-    },
-    {
       "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
       "publisher": "ECB",
       "date": "2026-12-02T17:40:00+09:00"
-    },
-    {
-      "title": "日本銀行が保有する国債の銘柄別残高",
-      "url": "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261130.xlsx",
-      "publisher": "日本銀行",
-      "date": "2026-12-02T17:00:00+09:00"
     },
     {
       "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
@@ -1244,12 +1280,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-01T23:00:00+09:00"
     },
     {
-      "title": "Piero Cipollone: Interview with The Banker",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-      "publisher": "ECB",
-      "date": "2026-12-01T17:00:00+09:00"
-    },
-    {
       "title": "California is a large and changing fuel market",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
       "publisher": "EIA",
@@ -1262,12 +1292,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-11-27T23:00:00+09:00"
     },
     {
-      "title": "Advance Retail Inventories",
-      "url": "https://www.census.gov/econ/indicators/index.html",
-      "publisher": "U.S. Census Bureau",
-      "date": "2026-11-27T22:30:00+09:00"
-    },
-    {
       "title": "Advance U.S. International Trade in Goods",
       "url": "https://www.census.gov/econ/indicators/index.html",
       "publisher": "U.S. Census Bureau",
@@ -1275,6 +1299,12 @@ window.MARKET_CALENDAR = {
     },
     {
       "title": "Advance Wholesale Inventories",
+      "url": "https://www.census.gov/econ/indicators/index.html",
+      "publisher": "U.S. Census Bureau",
+      "date": "2026-11-27T22:30:00+09:00"
+    },
+    {
+      "title": "Advance Retail Inventories",
       "url": "https://www.census.gov/econ/indicators/index.html",
       "publisher": "U.S. Census Bureau",
       "date": "2026-11-27T22:30:00+09:00"
@@ -1310,12 +1340,6 @@ window.MARKET_CALENDAR = {
       "publisher": "BEA"
     },
     {
-      "title": "Advance Monthly Manufacturers' Shipments, Inventories, and Orders",
-      "url": "https://www.census.gov/manufacturing/m3/",
-      "publisher": "U.S. Census Bureau",
-      "date": "2026-11-25T22:30:00+09:00"
-    },
-    {
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "date": "2026-11-25T04:00:00+09:00"
@@ -1333,34 +1357,10 @@ window.MARKET_CALENDAR = {
       "date": "2026-11-21T03:03:24+09:00"
     },
     {
-      "title": "SEC Charges Indianapolis-Based Backward Hat Capital and Its Co-Founders With $560 Million Dollar Offering Fraud and Obtains Emergency Relief",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-116-sec-charges-indianapolis-based-backward-hat-capital-its-co-founders-560-million-dollar-offering",
-      "publisher": "SEC",
-      "date": "2026-11-20T23:28:28+09:00"
-    },
-    {
       "title": "Activities of U.S. Multinational Enterprises, 2024",
       "url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
       "date": "2026-11-20T22:30:00+09:00",
       "publisher": "BEA"
-    },
-    {
-      "title": "Quarterly Services Survey",
-      "url": "https://www.census.gov/services/index.html",
-      "publisher": "U.S. Census Bureau",
-      "date": "2026-11-20T00:00:00+09:00"
-    },
-    {
-      "title": "SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-115-sec-eight-entities-used-fake-crypto-asset-trading-platforms-steal-more-37-million-us-investors",
-      "publisher": "SEC",
-      "date": "2026-11-19T23:39:02+09:00"
-    },
-    {
-      "title": "Oil flows through Middle East chokepoints increased in the third quarter",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=",
-      "publisher": "EIA",
-      "date": "2026-11-19T23:00:00+09:00"
     },
     {
       "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
@@ -2267,10 +2267,6 @@ window.MARKET_CALENDAR = {
       "unit": "%",
       "history": [
         {
-          "date": "2026-10-21",
-          "price": 5.13
-        },
-        {
           "date": "2026-10-22",
           "price": 4.96
         },
@@ -2385,6 +2381,10 @@ window.MARKET_CALENDAR = {
         {
           "date": "2026-12-03",
           "price": 5.08
+        },
+        {
+          "date": "2026-12-04",
+          "price": 5.01
         }
       ],
       "url": "https://fred.stlouisfed.org/series/DGS10"
@@ -2394,26 +2394,6 @@ window.MARKET_CALENDAR = {
       "name": "FRB貿易加重ドル指数",
       "unit": "指数（2006年1月＝100）",
       "history": [
-        {
-          "date": "2026-10-15",
-          "price": 121.5693
-        },
-        {
-          "date": "2026-10-16",
-          "price": 121.4048
-        },
-        {
-          "date": "2026-10-19",
-          "price": 121.3248
-        },
-        {
-          "date": "2026-10-20",
-          "price": 121.116
-        },
-        {
-          "date": "2026-10-21",
-          "price": 121.3422
-        },
         {
           "date": "2026-10-22",
           "price": 121.3531
@@ -2513,6 +2493,26 @@ window.MARKET_CALENDAR = {
         {
           "date": "2026-11-27",
           "price": 123.9881
+        },
+        {
+          "date": "2026-11-30",
+          "price": 124.3334
+        },
+        {
+          "date": "2026-12-01",
+          "price": 124.3031
+        },
+        {
+          "date": "2026-12-02",
+          "price": 124.4114
+        },
+        {
+          "date": "2026-12-03",
+          "price": 124.6154
+        },
+        {
+          "date": "2026-12-04",
+          "price": 124.5892
         }
       ],
       "url": "https://fred.stlouisfed.org/series/DTWEXBGS"
