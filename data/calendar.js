@@ -1,5 +1,5 @@
 window.MARKET_CALENDAR = {
-  "updatedAt": "2026-12-08T22:25:58+09:00",
+  "updatedAt": "2026-12-10T00:04:43+09:00",
   "coverage": [
     "2026-12-01",
     "2027-01-31"
@@ -1046,6 +1046,66 @@ window.MARKET_CALENDAR = {
   "analystTrends": [],
   "news": [
     {
+      "title": "Monthly Wholesale Trade: Sales and Inventories",
+      "url": "https://www.census.gov/wholesale/index.html",
+      "publisher": "U.S. Census Bureau",
+      "date": "2026-12-10T00:00:00+09:00"
+    },
+    {
+      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "publisher": "EIA",
+      "date": "2026-12-09T23:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の基準値段等：iシェアーズ　日本株 半導体メーカー トップ 10 ETF （MSCI）（コード690A）等10銘柄",
+      "url": "https://www.jpx.co.jp/news/1030/20261209-01.html",
+      "publisher": "JPX",
+      "date": "2026-12-09T18:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場の承認取消し（グロース市場）：（株）Ｂｅｒｒｙ",
+      "url": "https://www.jpx.co.jp/news/1021/20261209-11.html",
+      "publisher": "JPX",
+      "date": "2026-12-09T16:00:00+09:00"
+    },
+    {
+      "title": "マネーストック（11月）",
+      "url": "https://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
+      "publisher": "日本銀行",
+      "date": "2026-12-09T08:50:00+09:00"
+    },
+    {
+      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "publisher": "SEC",
+      "date": "2026-12-08T23:06:33+09:00"
+    },
+    {
+      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
+      "publisher": "EIA",
+      "date": "2026-12-08T23:00:00+09:00"
+    },
+    {
+      "title": "U.S. International Trade in Goods and Services, October 2026",
+      "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "date": "2026-12-08T22:30:00+09:00",
+      "publisher": "BEA"
+    },
+    {
+      "title": "U.S. International Trade in Goods and Services",
+      "url": "https://www.census.gov/foreign-trade/index.html",
+      "publisher": "U.S. Census Bureau",
+      "date": "2026-12-08T22:30:00+09:00"
+    },
+    {
+      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "publisher": "SEC",
+      "date": "2026-12-08T21:10:05+09:00"
+    },
+    {
       "title": "バーゼル銀行監督委員会によるプレス・リリースの公表について",
       "url": "https://www.boj.or.jp/finsys/intlact_fs/kisei/kis261208a.htm",
       "publisher": "日本銀行",
@@ -1160,12 +1220,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-07T08:50:00+09:00"
     },
     {
-      "title": "日本銀行の対政府取引（11月）",
-      "url": "https://www.boj.or.jp/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-12-07T08:50:00+09:00"
-    },
-    {
       "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
       "publisher": "SEC",
@@ -1188,18 +1242,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
       "publisher": "ECB",
       "date": "2026-12-04T17:15:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の初値決定前の気配運用について：（株）Ｇｉｎｚａ",
-      "url": "https://www.jpx.co.jp/news/1031/20261204_01.html",
-      "publisher": "JPX",
-      "date": "2026-12-04T13:00:00+09:00"
-    },
-    {
-      "title": "[OSE]国債先物における受渡適格銘柄及び交換比率一覧表の更新",
-      "url": "https://www.jpx.co.jp/derivatives/products/jgb/jgb-futures/02.html",
-      "publisher": "JPX",
-      "date": "2026-12-04T09:00:00+09:00"
     },
     {
       "title": "Manufacturers' Shipments, Inventories, and Orders",
@@ -1292,40 +1334,16 @@ window.MARKET_CALENDAR = {
       "date": "2026-11-27T23:00:00+09:00"
     },
     {
-      "title": "Advance U.S. International Trade in Goods",
-      "url": "https://www.census.gov/econ/indicators/index.html",
-      "publisher": "U.S. Census Bureau",
-      "date": "2026-11-27T22:30:00+09:00"
-    },
-    {
       "title": "Advance Wholesale Inventories",
       "url": "https://www.census.gov/econ/indicators/index.html",
       "publisher": "U.S. Census Bureau",
       "date": "2026-11-27T22:30:00+09:00"
     },
     {
-      "title": "Advance Retail Inventories",
+      "title": "Advance U.S. International Trade in Goods",
       "url": "https://www.census.gov/econ/indicators/index.html",
       "publisher": "U.S. Census Bureau",
       "date": "2026-11-27T22:30:00+09:00"
-    },
-    {
-      "title": "New Home Sales",
-      "url": "https://www.census.gov/construction/nrs/",
-      "publisher": "U.S. Census Bureau",
-      "date": "2026-11-26T00:00:00+09:00"
-    },
-    {
-      "title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
-      "publisher": "SEC",
-      "date": "2026-11-25T23:10:24+09:00"
-    },
-    {
-      "title": "Almost 60% of primary energy used for electricity is lost to conversion and transmission",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
-      "publisher": "EIA",
-      "date": "2026-11-25T23:00:00+09:00"
     },
     {
       "title": "GDP, (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
@@ -1343,18 +1361,6 @@ window.MARKET_CALENDAR = {
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "date": "2026-11-25T04:00:00+09:00"
-    },
-    {
-      "title": "How does EIA compare different types of energy?",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
-      "publisher": "EIA",
-      "date": "2026-11-24T23:00:00+09:00"
-    },
-    {
-      "title": "SEC Issues Proposal to Restructure the Consolidated Audit Trail",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-117-sec-issues-proposal-restructure-consolidated-audit-trail",
-      "publisher": "SEC",
-      "date": "2026-11-21T03:03:24+09:00"
     },
     {
       "title": "Activities of U.S. Multinational Enterprises, 2024",
@@ -1395,12 +1401,6 @@ window.MARKET_CALENDAR = {
       "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
       "date": "2026-11-13T02:45:00+09:00"
-    },
-    {
-      "title": "U.S. International Trade in Goods and Services, September 2026",
-      "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-september-2026",
-      "date": "2026-11-04T22:30:00+09:00",
-      "publisher": "BEA"
     },
     {
       "title": "AAPL 決算発表 · 2026-09-26終了四半期",
@@ -1648,15 +1648,6 @@ window.MARKET_CALENDAR = {
       "publisher": "Microsoft公式IR",
       "quarters": [
         {
-          "period": "2026-09-30",
-          "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
-          "releaseUrl": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
-          "releaseDate": "2026-10-28",
-          "revenue": 92279000000.0,
-          "netIncome": 36629000000.0,
-          "eps": 4.92
-        },
-        {
           "period": "2026-06-30",
           "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q4/press-release-webcast",
           "releaseUrl": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q4/press-release-webcast",
@@ -1682,6 +1673,15 @@ window.MARKET_CALENDAR = {
           "revenue": 81273000000.0,
           "netIncome": 38458000000.0,
           "eps": 5.16
+        },
+        {
+          "period": "2025-09-30",
+          "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q1/press-release-webcast",
+          "releaseUrl": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q1/press-release-webcast",
+          "releaseDate": "2025-10-29",
+          "revenue": 77673000000.0,
+          "netIncome": 27747000000.0,
+          "eps": 3.72
         }
       ]
     },
@@ -2139,38 +2139,6 @@ window.MARKET_CALENDAR = {
       "unit": "円／ドル",
       "history": [
         {
-          "date": "2026-10-09",
-          "price": 158.34
-        },
-        {
-          "date": "2026-10-13",
-          "price": 158.36
-        },
-        {
-          "date": "2026-10-14",
-          "price": 158.84
-        },
-        {
-          "date": "2026-10-15",
-          "price": 158.18
-        },
-        {
-          "date": "2026-10-16",
-          "price": 158.0
-        },
-        {
-          "date": "2026-10-19",
-          "price": 158.49
-        },
-        {
-          "date": "2026-10-20",
-          "price": 158.2
-        },
-        {
-          "date": "2026-10-21",
-          "price": 158.13
-        },
-        {
           "date": "2026-10-22",
           "price": 157.11
         },
@@ -2257,6 +2225,38 @@ window.MARKET_CALENDAR = {
         {
           "date": "2026-11-23",
           "price": 159.28
+        },
+        {
+          "date": "2026-11-24",
+          "price": 159.15
+        },
+        {
+          "date": "2026-11-25",
+          "price": 158.71
+        },
+        {
+          "date": "2026-11-27",
+          "price": 159.52
+        },
+        {
+          "date": "2026-11-30",
+          "price": 159.74
+        },
+        {
+          "date": "2026-12-01",
+          "price": 160.46
+        },
+        {
+          "date": "2026-12-02",
+          "price": 160.95
+        },
+        {
+          "date": "2026-12-03",
+          "price": 160.87
+        },
+        {
+          "date": "2026-12-04",
+          "price": 160.55
         }
       ],
       "url": "https://fred.stlouisfed.org/series/DEXJPUS"
@@ -2266,10 +2266,6 @@ window.MARKET_CALENDAR = {
       "name": "米国10年国債利回り",
       "unit": "%",
       "history": [
-        {
-          "date": "2026-10-22",
-          "price": 4.96
-        },
         {
           "date": "2026-10-23",
           "price": 5.0
@@ -2384,6 +2380,10 @@ window.MARKET_CALENDAR = {
         },
         {
           "date": "2026-12-04",
+          "price": 5.01
+        },
+        {
+          "date": "2026-12-07",
           "price": 5.01
         }
       ],
