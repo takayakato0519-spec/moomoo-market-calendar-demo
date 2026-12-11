@@ -1,5 +1,5 @@
 window.MARKET_CALENDAR = {
-  "updatedAt": "2026-12-11T01:58:40+09:00",
+  "updatedAt": "2026-12-12T03:23:09+09:00",
   "coverage": [
     "2026-12-01",
     "2027-01-31"
@@ -995,7 +995,9 @@ window.MARKET_CALENDAR = {
           {
             "label": "政策金利の誘導目標",
             "current": "4〜4.25%",
-            "previous": "3.75〜4%"
+            "previous": "3.75〜4%",
+            "firstObserved": "4〜4.25%",
+            "revisions": []
           }
         ],
         "previousSource": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
@@ -1018,12 +1020,16 @@ window.MARKET_CALENDAR = {
             "label": "CPI 前月比（季節調整済み）",
             "current": "-0.1%",
             "previous": "+0.4%",
+            "firstObserved": "-0.1%",
+            "revisions": [],
             "change": "-0.5ポイント"
           },
           {
             "label": "CPI 前年同月比",
             "current": "+3.7%",
-            "previous": null
+            "previous": null,
+            "firstObserved": "+3.7%",
+            "revisions": []
           }
         ]
       }
@@ -1086,6 +1092,90 @@ window.MARKET_CALENDAR = {
   "analystTrends": [],
   "news": [
     {
+      "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+      "publisher": "SEC",
+      "date": "2026-12-12T02:39:07+09:00"
+    },
+    {
+      "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+      "publisher": "SEC",
+      "date": "2026-12-12T01:18:00+09:00"
+    },
+    {
+      "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+      "publisher": "SEC",
+      "date": "2026-12-12T00:20:46+09:00"
+    },
+    {
+      "title": "Business Formation Statistics",
+      "url": "https://www.census.gov/econ/bfs/",
+      "publisher": "U.S. Census Bureau",
+      "date": "2026-12-12T00:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の基準値段等：ニッセイＥＴＦ 日経高配当株３０（コード714A）",
+      "url": "https://www.jpx.co.jp/news/1030/20261211-04.html",
+      "publisher": "JPX",
+      "date": "2026-12-11T18:00:00+09:00"
+    },
+    {
+      "title": "[JPX総研]JPX日経中小型株指数の構成銘柄の除外について",
+      "url": "https://www.jpx.co.jp/news/6030/20261211-02.html",
+      "publisher": "JPX",
+      "date": "2026-12-11T16:30:00+09:00"
+    },
+    {
+      "title": "[東証]上場廃止等の決定：（株）ボードルア",
+      "url": "https://www.jpx.co.jp/news/1023/20261211-11.html",
+      "publisher": "JPX",
+      "date": "2026-12-11T16:10:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場の承認（TOKYO PRO Market）：（株）ランドピア",
+      "url": "https://www.jpx.co.jp/equities/products/tpm/issues/index.html",
+      "publisher": "JPX",
+      "date": "2026-12-11T16:00:00+09:00"
+    },
+    {
+      "title": "[東証]監理銘柄（審査中）の指定：イメージ情報開発（株）",
+      "url": "https://www.jpx.co.jp/news/1021/20261211-21.html",
+      "publisher": "JPX",
+      "date": "2026-12-11T16:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の呼値の単位：iFreeETF 日本債券インデックス（DBI総合）（コード718A）",
+      "url": "https://www.jpx.co.jp/news/1030/20261211-03.html",
+      "publisher": "JPX",
+      "date": "2026-12-11T16:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の呼値の単位：AmovaETF 日経商社株トップ10（コード717A）",
+      "url": "https://www.jpx.co.jp/news/1030/20261211-02.html",
+      "publisher": "JPX",
+      "date": "2026-12-11T16:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の呼値の単位：iシェアーズ　日本株 通信サービス トップ 10 ETF （MSCI） （コード693A）等10銘柄",
+      "url": "https://www.jpx.co.jp/news/1030/20261211-01.html",
+      "publisher": "JPX",
+      "date": "2026-12-11T16:00:00+09:00"
+    },
+    {
+      "title": "通貨及び金融の調節に関する報告書",
+      "url": "https://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
+      "publisher": "日本銀行",
+      "date": "2026-12-11T14:00:00+09:00"
+    },
+    {
+      "title": "さくらレポート別冊「2027年度の地域企業の賃上げスタンス」",
+      "url": "https://www.boj.or.jp/research/brp/rer/rerb261211.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-11T11:00:00+09:00"
+    },
+    {
       "title": "Quarterly Services Survey",
       "url": "https://www.census.gov/services/index.html",
       "publisher": "U.S. Census Bureau",
@@ -1104,52 +1194,16 @@ window.MARKET_CALENDAR = {
       "publisher": "BEA"
     },
     {
-      "title": "[東証]上場廃止等の決定：イーソル（株）",
-      "url": "https://www.jpx.co.jp/news/1023/20261210-11.html",
-      "publisher": "JPX",
-      "date": "2026-12-10T16:40:00+09:00"
-    },
-    {
       "title": "フェイルの発生状況（11月）",
       "url": "https://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf",
       "publisher": "日本銀行",
       "date": "2026-12-10T16:30:00+09:00"
     },
     {
-      "title": "[東証]監理銘柄（確認中）の指定：スバル興業（株）",
-      "url": "https://www.jpx.co.jp/news/1023/20261210-12.html",
-      "publisher": "JPX",
-      "date": "2026-12-10T16:10:00+09:00"
-    },
-    {
       "title": "Frank Elderson: Interview with Milano Finanza",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
       "publisher": "ECB",
       "date": "2026-12-10T16:00:00+09:00"
-    },
-    {
-      "title": "[東証]上場廃止等の決定：（株）東武住販",
-      "url": "https://www.jpx.co.jp/news/1023/20261210-13.html",
-      "publisher": "JPX",
-      "date": "2026-12-10T15:40:00+09:00"
-    },
-    {
-      "title": "[東証]改善報告書の徴求及び公表措置：（株）ＡＮＡＰホールディングス",
-      "url": "https://www.jpx.co.jp/news/1023/20261210-14.html",
-      "publisher": "JPX",
-      "date": "2026-12-10T15:30:00+09:00"
-    },
-    {
-      "title": "[OSE]長期国債先物取引に係る中心限月取引の変更",
-      "url": "https://www.jpx.co.jp/news/2020/20261210-01.html",
-      "publisher": "JPX",
-      "date": "2026-12-10T15:20:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の初値決定前の気配運用について：（株）Ｂｅｙｏｎｔ",
-      "url": "https://www.jpx.co.jp/news/1031/20261210_01.html",
-      "publisher": "JPX",
-      "date": "2026-12-10T13:00:00+09:00"
     },
     {
       "title": "（論文）金融研究所DPSの掲載について",
@@ -1190,18 +1244,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
       "publisher": "EIA",
       "date": "2026-12-09T23:00:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の基準値段等：iシェアーズ　日本株 半導体メーカー トップ 10 ETF （MSCI）（コード690A）等10銘柄",
-      "url": "https://www.jpx.co.jp/news/1030/20261209-01.html",
-      "publisher": "JPX",
-      "date": "2026-12-09T18:00:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場の承認取消し（グロース市場）：（株）Ｂｅｒｒｙ",
-      "url": "https://www.jpx.co.jp/news/1021/20261209-11.html",
-      "publisher": "JPX",
-      "date": "2026-12-09T16:00:00+09:00"
     },
     {
       "title": "マネーストック（11月）",
@@ -1258,12 +1300,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-08T10:00:00+09:00"
     },
     {
-      "title": "貸出・預金動向（11月）",
-      "url": "https://www.boj.or.jp/statistics/dl/depo/kashi/kasi2611.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-12-08T08:50:00+09:00"
-    },
-    {
       "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
       "publisher": "SEC",
@@ -1294,28 +1330,10 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-07T23:00:00+09:00"
     },
     {
-      "title": "バーゼル銀行監督委員会による市中協議文書「技術的改訂―各種の技術的改訂」の公表について",
-      "url": "https://www.boj.or.jp/finsys/intlact_fs/kisei/kis261207a.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-07T17:00:00+09:00"
-    },
-    {
-      "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
-      "publisher": "SEC",
-      "date": "2026-12-04T22:55:00+09:00"
-    },
-    {
       "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
       "publisher": "ECB",
       "date": "2026-12-04T22:00:00+09:00"
-    },
-    {
-      "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
-      "publisher": "SEC",
-      "date": "2026-12-04T20:47:02+09:00"
     },
     {
       "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
@@ -1334,12 +1352,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
       "publisher": "EIA",
       "date": "2026-12-03T23:00:00+09:00"
-    },
-    {
-      "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
-      "publisher": "SEC",
-      "date": "2026-12-03T03:15:00+09:00"
     },
     {
       "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
@@ -1394,12 +1406,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
       "publisher": "EIA",
       "date": "2026-11-27T23:00:00+09:00"
-    },
-    {
-      "title": "Advance Wholesale Inventories",
-      "url": "https://www.census.gov/econ/indicators/index.html",
-      "publisher": "U.S. Census Bureau",
-      "date": "2026-11-27T22:30:00+09:00"
     },
     {
       "title": "GDP, (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
@@ -2307,10 +2313,6 @@ window.MARKET_CALENDAR = {
       "unit": "%",
       "history": [
         {
-          "date": "2026-10-26",
-          "price": 5.0
-        },
-        {
           "date": "2026-10-27",
           "price": 4.99
         },
@@ -2425,6 +2427,10 @@ window.MARKET_CALENDAR = {
         {
           "date": "2026-12-08",
           "price": 5.01
+        },
+        {
+          "date": "2026-12-09",
+          "price": 4.92
         }
       ],
       "url": "https://fred.stlouisfed.org/series/DGS10"
