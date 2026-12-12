@@ -1,5 +1,5 @@
 window.MARKET_CALENDAR = {
-  "updatedAt": "2026-12-12T03:23:09+09:00",
+  "updatedAt": "2026-12-13T02:01:44+09:00",
   "coverage": [
     "2026-12-01",
     "2027-01-31"
@@ -1092,6 +1092,12 @@ window.MARKET_CALENDAR = {
   "analystTrends": [],
   "news": [
     {
+      "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+      "publisher": "SEC",
+      "date": "2026-12-12T04:00:00+09:00"
+    },
+    {
       "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
       "publisher": "SEC",
@@ -1304,12 +1310,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
       "publisher": "SEC",
       "date": "2026-12-08T02:58:00+09:00"
-    },
-    {
-      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-      "publisher": "SEC",
-      "date": "2026-12-08T02:09:00+09:00"
     },
     {
       "title": "Quarterly Financial Report - Retail",
@@ -2313,10 +2313,6 @@ window.MARKET_CALENDAR = {
       "unit": "%",
       "history": [
         {
-          "date": "2026-10-27",
-          "price": 4.99
-        },
-        {
           "date": "2026-10-28",
           "price": 5.05
         },
@@ -2431,6 +2427,10 @@ window.MARKET_CALENDAR = {
         {
           "date": "2026-12-09",
           "price": 4.92
+        },
+        {
+          "date": "2026-12-10",
+          "price": 4.93
         }
       ],
       "url": "https://fred.stlouisfed.org/series/DGS10"
