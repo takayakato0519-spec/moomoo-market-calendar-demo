@@ -1,5 +1,5 @@
 window.MARKET_CALENDAR = {
-  "updatedAt": "2026-12-14T01:13:04+09:00",
+  "updatedAt": "2026-12-15T02:41:48+09:00",
   "coverage": [
     "2026-12-01",
     "2027-01-31"
@@ -1092,6 +1092,66 @@ window.MARKET_CALENDAR = {
   "analystTrends": [],
   "news": [
     {
+      "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+      "publisher": "SEC",
+      "date": "2026-12-15T01:45:00+09:00"
+    },
+    {
+      "title": "ECB selects design for new euro banknotes",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+      "publisher": "ECB",
+      "date": "2026-12-15T01:40:00+09:00"
+    },
+    {
+      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+      "publisher": "ECB",
+      "date": "2026-12-15T00:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の基準値段等：ＳＭＴ ＥＴＦ日本株式モメンタムファンド（コード715A）",
+      "url": "https://www.jpx.co.jp/news/1030/20261214-01.html",
+      "publisher": "JPX",
+      "date": "2026-12-14T18:00:00+09:00"
+    },
+    {
+      "title": "日本銀行が保有する国債の銘柄別残高",
+      "url": "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "publisher": "日本銀行",
+      "date": "2026-12-14T17:00:00+09:00"
+    },
+    {
+      "title": "[東証]プライム市場からスタンダード市場への変更：ダブル・スコープ（株）",
+      "url": "https://www.jpx.co.jp/listing/stocks/transfers/index.html",
+      "publisher": "JPX",
+      "date": "2026-12-14T16:00:00+09:00"
+    },
+    {
+      "title": "[東証]グロース市場からスタンダード市場への変更：（株）デ・ウエスタン・セラピテクス研究所",
+      "url": "https://www.jpx.co.jp/listing/stocks/transfers/index.html",
+      "publisher": "JPX",
+      "date": "2026-12-14T16:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の初値決定前の気配運用について：スマートニュース（株）",
+      "url": "https://www.jpx.co.jp/news/1031/20261214_01.html",
+      "publisher": "JPX",
+      "date": "2026-12-14T13:00:00+09:00"
+    },
+    {
+      "title": "営業毎旬報告（12月10日現在）",
+      "url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261210.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-14T10:00:00+09:00"
+    },
+    {
+      "title": "短観（12月）＜概要、要旨＞",
+      "url": "https://www.boj.or.jp/statistics/tk/tankan12a.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-14T08:50:00+09:00"
+    },
+    {
       "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
       "publisher": "SEC",
@@ -1142,30 +1202,6 @@ window.MARKET_CALENDAR = {
     {
       "title": "[東証]新規上場の承認（TOKYO PRO Market）：（株）ランドピア",
       "url": "https://www.jpx.co.jp/equities/products/tpm/issues/index.html",
-      "publisher": "JPX",
-      "date": "2026-12-11T16:00:00+09:00"
-    },
-    {
-      "title": "[東証]監理銘柄（審査中）の指定：イメージ情報開発（株）",
-      "url": "https://www.jpx.co.jp/news/1021/20261211-21.html",
-      "publisher": "JPX",
-      "date": "2026-12-11T16:00:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の呼値の単位：iFreeETF 日本債券インデックス（DBI総合）（コード718A）",
-      "url": "https://www.jpx.co.jp/news/1030/20261211-03.html",
-      "publisher": "JPX",
-      "date": "2026-12-11T16:00:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の呼値の単位：AmovaETF 日経商社株トップ10（コード717A）",
-      "url": "https://www.jpx.co.jp/news/1030/20261211-02.html",
-      "publisher": "JPX",
-      "date": "2026-12-11T16:00:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の呼値の単位：iシェアーズ　日本株 通信サービス トップ 10 ETF （MSCI） （コード693A）等10銘柄",
-      "url": "https://www.jpx.co.jp/news/1030/20261211-01.html",
       "publisher": "JPX",
       "date": "2026-12-11T16:00:00+09:00"
     },
@@ -1252,12 +1288,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-09T23:00:00+09:00"
     },
     {
-      "title": "マネーストック（11月）",
-      "url": "https://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-12-09T08:50:00+09:00"
-    },
-    {
       "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
       "publisher": "SEC",
@@ -1288,28 +1318,10 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-08T21:10:05+09:00"
     },
     {
-      "title": "バーゼル銀行監督委員会によるプレス・リリースの公表について",
-      "url": "https://www.boj.or.jp/finsys/intlact_fs/kisei/kis261208a.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-08T17:00:00+09:00"
-    },
-    {
       "title": "Philip R. Lane: Interview with Le Monde",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
       "publisher": "ECB",
       "date": "2026-12-08T16:30:00+09:00"
-    },
-    {
-      "title": "日本銀行やその役職員の関与を装った不審な連絡・勧誘・ウェブサイト・SNSアカウントなどにご注意ください",
-      "url": "https://www.boj.or.jp/about/organization/notice/index.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-08T10:00:00+09:00"
-    },
-    {
-      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-      "publisher": "SEC",
-      "date": "2026-12-08T02:58:00+09:00"
     },
     {
       "title": "Quarterly Financial Report - Retail",
@@ -1358,18 +1370,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
       "publisher": "ECB",
       "date": "2026-12-03T02:30:00+09:00"
-    },
-    {
-      "title": "Philip R. Lane: Interview with Die Zeit",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-      "publisher": "ECB",
-      "date": "2026-12-03T01:00:00+09:00"
-    },
-    {
-      "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
-      "publisher": "ECB",
-      "date": "2026-12-03T00:00:00+09:00"
     },
     {
       "title": "Nevada relies on neighboring states for its transport fuels",
