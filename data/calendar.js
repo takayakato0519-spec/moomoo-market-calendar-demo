@@ -1,5 +1,5 @@
 window.MARKET_CALENDAR = {
-  "updatedAt": "2026-12-16T06:50:49+09:00",
+  "updatedAt": "2026-12-16T22:34:57+09:00",
   "coverage": [
     "2026-12-01",
     "2027-01-31"
@@ -1056,6 +1056,8 @@ window.MARKET_CALENDAR = {
             "label": "PPI 前月比",
             "current": "-0.1%",
             "previous": "+0.1%",
+            "firstObserved": "-0.1%",
+            "revisions": [],
             "change": "-0.2ポイント"
           }
         ]
@@ -1110,6 +1112,66 @@ window.MARKET_CALENDAR = {
   "analystTrends": [],
   "news": [
     {
+      "title": "Advance Monthly Sales for Retail and Food Services",
+      "url": "https://www.census.gov/retail/index.html",
+      "publisher": "U.S. Census Bureau",
+      "date": "2026-12-16T22:30:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の基準値段等：iシェアーズ　日本株 通信サービス トップ 10 ETF （MSCI） （コード693A）等10銘柄",
+      "url": "https://www.jpx.co.jp/news/1030/20261216-01.html",
+      "publisher": "JPX",
+      "date": "2026-12-16T18:00:00+09:00"
+    },
+    {
+      "title": "[東証]上場廃止等の決定：（株）リビングハウス",
+      "url": "https://www.jpx.co.jp/news/1021/20261216-18.html",
+      "publisher": "JPX",
+      "date": "2026-12-16T17:15:00+09:00"
+    },
+    {
+      "title": "業態別の日銀当座預金残高（11月）",
+      "url": "https://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
+      "publisher": "日本銀行",
+      "date": "2026-12-16T17:00:00+09:00"
+    },
+    {
+      "title": "[東証]プライム市場からスタンダード市場への変更：（株）ピックルスホールディングス",
+      "url": "https://www.jpx.co.jp/listing/stocks/transfers/index.html",
+      "publisher": "JPX",
+      "date": "2026-12-16T16:00:00+09:00"
+    },
+    {
+      "title": "[JPX,東証]カーボン・クレジット市場における売買の対象の追加（JCMクレジット）について（制度要綱の公表等）",
+      "url": "https://www.jpx.co.jp/news/2040/20261216-02.html",
+      "publisher": "JPX",
+      "date": "2026-12-16T16:00:00+09:00"
+    },
+    {
+      "title": "[OSE]株式会社日本証券クリアリング機構におけるクロスマージン制度の利用者拡大に伴う当社関連諸規則の一部改正について",
+      "url": "https://www.jpx.co.jp/news/2040/20261216-01.html",
+      "publisher": "JPX",
+      "date": "2026-12-16T16:00:00+09:00"
+    },
+    {
+      "title": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
+      "url": "https://www.boj.or.jp/about/release_2026/rel261216a.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-16T14:05:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の初値決定前の気配運用について：（株）FOLIOホールディングス",
+      "url": "https://www.jpx.co.jp/news/1031/20261216_01.html",
+      "publisher": "JPX",
+      "date": "2026-12-16T13:00:00+09:00"
+    },
+    {
+      "title": "本店見学案内担当者の募集について",
+      "url": "https://www.boj.or.jp/about/recruit/rec261216a.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-16T11:00:00+09:00"
+    },
+    {
       "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
       "publisher": "SEC",
@@ -1140,30 +1202,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-15T16:30:00+09:00"
     },
     {
-      "title": "[東証]上場廃止等の決定：サークレイス（株）",
-      "url": "https://www.jpx.co.jp/news/1023/20261215-12.html",
-      "publisher": "JPX",
-      "date": "2026-12-15T16:10:00+09:00"
-    },
-    {
-      "title": "[東証]監理銘柄（確認中）の指定：（株）ナレルグループ",
-      "url": "https://www.jpx.co.jp/news/1023/20261215-13.html",
-      "publisher": "JPX",
-      "date": "2026-12-15T16:10:00+09:00"
-    },
-    {
-      "title": "[東証]グロース市場からスタンダード市場への変更：ＭＲＴ（株）",
-      "url": "https://www.jpx.co.jp/listing/stocks/transfers/index.html",
-      "publisher": "JPX",
-      "date": "2026-12-15T16:00:00+09:00"
-    },
-    {
-      "title": "[東証]上場廃止等の決定：（株）ＣＥホールディングス",
-      "url": "https://www.jpx.co.jp/news/1023/20261215-11.html",
-      "publisher": "JPX",
-      "date": "2026-12-15T15:40:00+09:00"
-    },
-    {
       "title": "短観（12月）＜調査全容＞",
       "url": "https://www.boj.or.jp/statistics/tk/tankan12b.htm",
       "publisher": "日本銀行",
@@ -1188,34 +1226,16 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-15T00:00:00+09:00"
     },
     {
-      "title": "[東証]新規上場日の基準値段等：ＳＭＴ ＥＴＦ日本株式モメンタムファンド（コード715A）",
-      "url": "https://www.jpx.co.jp/news/1030/20261214-01.html",
-      "publisher": "JPX",
-      "date": "2026-12-14T18:00:00+09:00"
-    },
-    {
       "title": "日本銀行が保有する国債の銘柄別残高",
       "url": "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "publisher": "日本銀行",
       "date": "2026-12-14T17:00:00+09:00"
     },
     {
-      "title": "[東証]プライム市場からスタンダード市場への変更：ダブル・スコープ（株）",
-      "url": "https://www.jpx.co.jp/listing/stocks/transfers/index.html",
-      "publisher": "JPX",
-      "date": "2026-12-14T16:00:00+09:00"
-    },
-    {
       "title": "営業毎旬報告（12月10日現在）",
       "url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261210.htm",
       "publisher": "日本銀行",
       "date": "2026-12-14T10:00:00+09:00"
-    },
-    {
-      "title": "短観（12月）＜概要、要旨＞",
-      "url": "https://www.boj.or.jp/statistics/tk/tankan12a.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-14T08:50:00+09:00"
     },
     {
       "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
@@ -1246,18 +1266,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.census.gov/econ/bfs/",
       "publisher": "U.S. Census Bureau",
       "date": "2026-12-12T00:00:00+09:00"
-    },
-    {
-      "title": "通貨及び金融の調節に関する報告書",
-      "url": "https://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-12-11T14:00:00+09:00"
-    },
-    {
-      "title": "さくらレポート別冊「2027年度の地域企業の賃上げスタンス」",
-      "url": "https://www.boj.or.jp/research/brp/rer/rerb261211.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-11T11:00:00+09:00"
     },
     {
       "title": "Quarterly Services Survey",
@@ -1400,12 +1408,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
       "date": "2026-12-02T22:30:00+09:00",
       "publisher": "BEA"
-    },
-    {
-      "title": "Construction Spending",
-      "url": "https://www.census.gov/construction/c30/c30index.html",
-      "publisher": "U.S. Census Bureau",
-      "date": "2026-12-02T00:00:00+09:00"
     },
     {
       "title": "Hawaii imports fuel to supplement its lone oil refinery",
