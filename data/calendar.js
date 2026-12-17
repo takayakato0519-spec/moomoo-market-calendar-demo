@@ -1,5 +1,5 @@
 window.MARKET_CALENDAR = {
-  "updatedAt": "2026-12-16T22:34:57+09:00",
+  "updatedAt": "2026-12-17T17:36:18+09:00",
   "coverage": [
     "2026-12-01",
     "2027-01-31"
@@ -1112,6 +1112,72 @@ window.MARKET_CALENDAR = {
   "analystTrends": [],
   "news": [
     {
+      "title": "実質輸出入の動向",
+      "url": "https://www.boj.or.jp/research/research_data/reri/index.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-17T16:00:00+09:00"
+    },
+    {
+      "title": "[東証]グロース市場からプライム市場への変更：（株）ＢｕｙＳｅｌｌ　Ｔｅｃｈｎｏｌｏｇｉｅｓ",
+      "url": "https://www.jpx.co.jp/listing/stocks/transfers/index.html",
+      "publisher": "JPX",
+      "date": "2026-12-17T16:00:00+09:00"
+    },
+    {
+      "title": "[東証]改善状況報告書の公衆の縦覧：（株）イーエムネットジャパン",
+      "url": "https://www.jpx.co.jp/news/1023/20261217-11.html",
+      "publisher": "JPX",
+      "date": "2026-12-17T16:00:00+09:00"
+    },
+    {
+      "title": "[東証]制限値幅の拡大：3銘柄",
+      "url": "https://www.jpx.co.jp/news/1030/20261217-01.html",
+      "publisher": "JPX",
+      "date": "2026-12-17T15:45:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の初値決定前の気配運用について：（株）ランドピア",
+      "url": "https://www.jpx.co.jp/news/1031/20261217_04.html",
+      "publisher": "JPX",
+      "date": "2026-12-17T13:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の初値決定前の気配運用について：（株）コネクティ",
+      "url": "https://www.jpx.co.jp/news/1031/20261217_02.html",
+      "publisher": "JPX",
+      "date": "2026-12-17T13:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の初値決定前の気配運用について：（株）GROWTH VERSE",
+      "url": "https://www.jpx.co.jp/news/1031/20261217_03.html",
+      "publisher": "JPX",
+      "date": "2026-12-17T13:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の初値決定前の気配運用について：（株）ＩＧホールディングス",
+      "url": "https://www.jpx.co.jp/news/1031/20261217_01.html",
+      "publisher": "JPX",
+      "date": "2026-12-17T13:00:00+09:00"
+    },
+    {
+      "title": "資金循環統計（速報）（2026年第3四半期）",
+      "url": "https://www.boj.or.jp/statistics/sj/sj.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-17T08:50:00+09:00"
+    },
+    {
+      "title": "Manufacturing and Trade Inventories and Sales",
+      "url": "https://www.census.gov/mtis/index.html",
+      "publisher": "U.S. Census Bureau",
+      "date": "2026-12-17T00:00:00+09:00"
+    },
+    {
+      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+      "publisher": "SEC",
+      "date": "2026-12-16T23:30:24+09:00"
+    },
+    {
       "title": "Advance Monthly Sales for Retail and Food Services",
       "url": "https://www.census.gov/retail/index.html",
       "publisher": "U.S. Census Bureau",
@@ -1124,46 +1190,16 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-16T18:00:00+09:00"
     },
     {
-      "title": "[東証]上場廃止等の決定：（株）リビングハウス",
-      "url": "https://www.jpx.co.jp/news/1021/20261216-18.html",
-      "publisher": "JPX",
-      "date": "2026-12-16T17:15:00+09:00"
-    },
-    {
       "title": "業態別の日銀当座預金残高（11月）",
       "url": "https://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
       "publisher": "日本銀行",
       "date": "2026-12-16T17:00:00+09:00"
     },
     {
-      "title": "[東証]プライム市場からスタンダード市場への変更：（株）ピックルスホールディングス",
-      "url": "https://www.jpx.co.jp/listing/stocks/transfers/index.html",
-      "publisher": "JPX",
-      "date": "2026-12-16T16:00:00+09:00"
-    },
-    {
-      "title": "[JPX,東証]カーボン・クレジット市場における売買の対象の追加（JCMクレジット）について（制度要綱の公表等）",
-      "url": "https://www.jpx.co.jp/news/2040/20261216-02.html",
-      "publisher": "JPX",
-      "date": "2026-12-16T16:00:00+09:00"
-    },
-    {
-      "title": "[OSE]株式会社日本証券クリアリング機構におけるクロスマージン制度の利用者拡大に伴う当社関連諸規則の一部改正について",
-      "url": "https://www.jpx.co.jp/news/2040/20261216-01.html",
-      "publisher": "JPX",
-      "date": "2026-12-16T16:00:00+09:00"
-    },
-    {
       "title": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
       "url": "https://www.boj.or.jp/about/release_2026/rel261216a.htm",
       "publisher": "日本銀行",
       "date": "2026-12-16T14:05:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の初値決定前の気配運用について：（株）FOLIOホールディングス",
-      "url": "https://www.jpx.co.jp/news/1031/20261216_01.html",
-      "publisher": "JPX",
-      "date": "2026-12-16T13:00:00+09:00"
     },
     {
       "title": "本店見学案内担当者の募集について",
@@ -1178,12 +1214,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-16T03:00:14+09:00"
     },
     {
-      "title": "[東証]監理銘柄（確認中）の指定：（株）インテリジェント　ウェイブ",
-      "url": "https://www.jpx.co.jp/news/1023/20261215-14.html",
-      "publisher": "JPX",
-      "date": "2026-12-15T19:40:00+09:00"
-    },
-    {
       "title": "金融安定理事会による市中協議文書「国債市場におけるノンバンクのレバレッジ取引戦略：金融安定モニタリングのための指標」の公表について",
       "url": "https://www.boj.or.jp/intl_finance/meeting/group/gro261215a.htm",
       "publisher": "日本銀行",
@@ -1194,12 +1224,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.boj.or.jp/finsys/intlact_fs/kisei/kis261215a.htm",
       "publisher": "日本銀行",
       "date": "2026-12-15T17:00:00+09:00"
-    },
-    {
-      "title": "[OSE]有価証券オプションの取扱い（2026年12月29日調整分）",
-      "url": "https://www.jpx.co.jp/news/2020/20261215-01.html",
-      "publisher": "JPX",
-      "date": "2026-12-15T16:30:00+09:00"
     },
     {
       "title": "短観（12月）＜調査全容＞",
@@ -1224,18 +1248,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
       "publisher": "ECB",
       "date": "2026-12-15T00:00:00+09:00"
-    },
-    {
-      "title": "日本銀行が保有する国債の銘柄別残高",
-      "url": "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261210.xlsx",
-      "publisher": "日本銀行",
-      "date": "2026-12-14T17:00:00+09:00"
-    },
-    {
-      "title": "営業毎旬報告（12月10日現在）",
-      "url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261210.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-14T10:00:00+09:00"
     },
     {
       "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
@@ -1320,12 +1332,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-09T23:00:00+09:00"
     },
     {
-      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-      "publisher": "SEC",
-      "date": "2026-12-08T23:06:33+09:00"
-    },
-    {
       "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
       "publisher": "EIA",
@@ -1378,12 +1384,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
       "publisher": "ECB",
       "date": "2026-12-04T17:15:00+09:00"
-    },
-    {
-      "title": "Manufacturers' Shipments, Inventories, and Orders",
-      "url": "https://www.census.gov/manufacturing/m3/",
-      "publisher": "U.S. Census Bureau",
-      "date": "2026-12-04T00:00:00+09:00"
     },
     {
       "title": "Natural gas generation set summer record as renewables gained market share",
@@ -1819,26 +1819,6 @@ window.MARKET_CALENDAR = {
       "unit": "ドル／バレル",
       "history": [
         {
-          "date": "2026-10-27",
-          "price": 103.37
-        },
-        {
-          "date": "2026-10-28",
-          "price": 106.25
-        },
-        {
-          "date": "2026-10-29",
-          "price": 105.51
-        },
-        {
-          "date": "2026-10-30",
-          "price": 107.56
-        },
-        {
-          "date": "2026-11-02",
-          "price": 100.06
-        },
-        {
           "date": "2026-11-03",
           "price": 99.64
         },
@@ -1937,6 +1917,26 @@ window.MARKET_CALENDAR = {
         {
           "date": "2026-12-08",
           "price": 84.21
+        },
+        {
+          "date": "2026-12-09",
+          "price": 83.93
+        },
+        {
+          "date": "2026-12-10",
+          "price": 83.75
+        },
+        {
+          "date": "2026-12-11",
+          "price": 79.0
+        },
+        {
+          "date": "2026-12-14",
+          "price": 79.19
+        },
+        {
+          "date": "2026-12-15",
+          "price": 77.73
         }
       ],
       "url": "https://fred.stlouisfed.org/series/DCOILWTICO"
@@ -1946,26 +1946,6 @@ window.MARKET_CALENDAR = {
       "name": "ブレント原油",
       "unit": "ドル／バレル",
       "history": [
-        {
-          "date": "2026-10-28",
-          "price": 119.2
-        },
-        {
-          "date": "2026-10-29",
-          "price": 115.28
-        },
-        {
-          "date": "2026-10-30",
-          "price": 120.15
-        },
-        {
-          "date": "2026-11-02",
-          "price": 107.39
-        },
-        {
-          "date": "2026-11-03",
-          "price": 107.03
-        },
         {
           "date": "2026-11-04",
           "price": 91.84
@@ -2065,6 +2045,26 @@ window.MARKET_CALENDAR = {
         {
           "date": "2026-12-08",
           "price": 101.36
+        },
+        {
+          "date": "2026-12-09",
+          "price": 95.7
+        },
+        {
+          "date": "2026-12-10",
+          "price": 90.83
+        },
+        {
+          "date": "2026-12-11",
+          "price": 84.37
+        },
+        {
+          "date": "2026-12-14",
+          "price": 84.28
+        },
+        {
+          "date": "2026-12-15",
+          "price": 83.33
         }
       ],
       "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
@@ -2074,26 +2074,6 @@ window.MARKET_CALENDAR = {
       "name": "ヘンリーハブ天然ガス",
       "unit": "ドル／MMBtu",
       "history": [
-        {
-          "date": "2026-10-27",
-          "price": 2.76
-        },
-        {
-          "date": "2026-10-28",
-          "price": 2.86
-        },
-        {
-          "date": "2026-10-29",
-          "price": 2.68
-        },
-        {
-          "date": "2026-10-30",
-          "price": 2.42
-        },
-        {
-          "date": "2026-11-02",
-          "price": 2.54
-        },
         {
           "date": "2026-11-03",
           "price": 2.63
@@ -2193,6 +2173,26 @@ window.MARKET_CALENDAR = {
         {
           "date": "2026-12-08",
           "price": 3.09
+        },
+        {
+          "date": "2026-12-09",
+          "price": 2.9
+        },
+        {
+          "date": "2026-12-10",
+          "price": 2.95
+        },
+        {
+          "date": "2026-12-11",
+          "price": 2.87
+        },
+        {
+          "date": "2026-12-14",
+          "price": 3.16
+        },
+        {
+          "date": "2026-12-15",
+          "price": 3.29
         }
       ],
       "url": "https://fred.stlouisfed.org/series/DHHNGSP"
@@ -2333,10 +2333,6 @@ window.MARKET_CALENDAR = {
       "unit": "%",
       "history": [
         {
-          "date": "2026-10-30",
-          "price": 4.94
-        },
-        {
           "date": "2026-11-02",
           "price": 4.91
         },
@@ -2451,6 +2447,10 @@ window.MARKET_CALENDAR = {
         {
           "date": "2026-12-14",
           "price": 4.86
+        },
+        {
+          "date": "2026-12-15",
+          "price": 4.84
         }
       ],
       "url": "https://fred.stlouisfed.org/series/DGS10"
