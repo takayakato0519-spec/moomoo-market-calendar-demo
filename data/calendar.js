@@ -1,5 +1,5 @@
 window.MARKET_CALENDAR = {
-  "updatedAt": "2026-12-17T17:36:18+09:00",
+  "updatedAt": "2026-12-18T17:28:45+09:00",
   "coverage": [
     "2026-12-01",
     "2027-01-31"
@@ -1112,6 +1112,96 @@ window.MARKET_CALENDAR = {
   "analystTrends": [],
   "news": [
     {
+      "title": "総裁記者会見（12月18日）動画の配信開始",
+      "url": "https://www.boj.or.jp/about/release/sousaidouga.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-18T16:50:00+09:00"
+    },
+    {
+      "title": "[東証]グロース市場からスタンダード市場への変更：（株）ミクリード",
+      "url": "https://www.jpx.co.jp/listing/stocks/transfers/index.html",
+      "publisher": "JPX",
+      "date": "2026-12-18T16:00:00+09:00"
+    },
+    {
+      "title": "[OSE,TOCOM]2027年下半期におけるデリバティブの祝日取引実施日（確定）について",
+      "url": "https://www.jpx.co.jp/news/2040/20261218-01.html",
+      "publisher": "JPX",
+      "date": "2026-12-18T16:00:00+09:00"
+    },
+    {
+      "title": "[東証]上場廃止等の決定：アイテル（株）",
+      "url": "https://www.jpx.co.jp/news/1021/20261218-18.html",
+      "publisher": "JPX",
+      "date": "2026-12-18T15:15:00+09:00"
+    },
+    {
+      "title": "金融市場調節方針の変更について",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "publisher": "日本銀行",
+      "date": "2026-12-18T12:40:00+09:00"
+    },
+    {
+      "title": "「補完当座預金制度基本要領」の一部改正について",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
+      "publisher": "日本銀行",
+      "date": "2026-12-18T12:08:00+09:00"
+    },
+    {
+      "title": "（参考）金融市場調節方針の変更（2026年12月金融政策決定会合）",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "publisher": "日本銀行",
+      "date": "2026-12-18T11:53:00+09:00"
+    },
+    {
+      "title": "報告省令レート（1月分）",
+      "url": "https://www.boj.or.jp/about/services/tame/tame_rate/syorei/hou2701.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-18T09:00:00+09:00"
+    },
+    {
+      "title": "基準外国為替相場及び裁定外国為替相場（1月分）",
+      "url": "https://www.boj.or.jp/about/services/tame/tame_rate/kijun/kiju2701.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-18T09:00:00+09:00"
+    },
+    {
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "publisher": "ECB",
+      "date": "2026-12-17T23:00:00+09:00"
+    },
+    {
+      "title": "Global seaborne diesel exports recovered in October",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+      "publisher": "EIA",
+      "date": "2026-12-17T23:00:00+09:00"
+    },
+    {
+      "title": "New Residential Construction",
+      "url": "https://www.census.gov/construction/nrc/index.html",
+      "publisher": "U.S. Census Bureau",
+      "date": "2026-12-17T22:30:00+09:00"
+    },
+    {
+      "title": "Monetary policy decisions",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "publisher": "ECB",
+      "date": "2026-12-17T22:15:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の基準値段等：iFreeETF 日本債券インデックス（DBI総合）（コード718A）",
+      "url": "https://www.jpx.co.jp/news/1030/20261217-02.html",
+      "publisher": "JPX",
+      "date": "2026-12-17T18:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の基準値段等：AmovaETF 日経商社株トップ10（コード717A）",
+      "url": "https://www.jpx.co.jp/news/1030/20261217-03.html",
+      "publisher": "JPX",
+      "date": "2026-12-17T18:00:00+09:00"
+    },
+    {
       "title": "実質輸出入の動向",
       "url": "https://www.boj.or.jp/research/research_data/reri/index.htm",
       "publisher": "日本銀行",
@@ -1134,30 +1224,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.jpx.co.jp/news/1030/20261217-01.html",
       "publisher": "JPX",
       "date": "2026-12-17T15:45:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の初値決定前の気配運用について：（株）ランドピア",
-      "url": "https://www.jpx.co.jp/news/1031/20261217_04.html",
-      "publisher": "JPX",
-      "date": "2026-12-17T13:00:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の初値決定前の気配運用について：（株）コネクティ",
-      "url": "https://www.jpx.co.jp/news/1031/20261217_02.html",
-      "publisher": "JPX",
-      "date": "2026-12-17T13:00:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の初値決定前の気配運用について：（株）GROWTH VERSE",
-      "url": "https://www.jpx.co.jp/news/1031/20261217_03.html",
-      "publisher": "JPX",
-      "date": "2026-12-17T13:00:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の初値決定前の気配運用について：（株）ＩＧホールディングス",
-      "url": "https://www.jpx.co.jp/news/1031/20261217_01.html",
-      "publisher": "JPX",
-      "date": "2026-12-17T13:00:00+09:00"
     },
     {
       "title": "資金循環統計（速報）（2026年第3四半期）",
@@ -1184,52 +1250,10 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-16T22:30:00+09:00"
     },
     {
-      "title": "[東証]新規上場日の基準値段等：iシェアーズ　日本株 通信サービス トップ 10 ETF （MSCI） （コード693A）等10銘柄",
-      "url": "https://www.jpx.co.jp/news/1030/20261216-01.html",
-      "publisher": "JPX",
-      "date": "2026-12-16T18:00:00+09:00"
-    },
-    {
-      "title": "業態別の日銀当座預金残高（11月）",
-      "url": "https://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
-      "publisher": "日本銀行",
-      "date": "2026-12-16T17:00:00+09:00"
-    },
-    {
-      "title": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
-      "url": "https://www.boj.or.jp/about/release_2026/rel261216a.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-16T14:05:00+09:00"
-    },
-    {
-      "title": "本店見学案内担当者の募集について",
-      "url": "https://www.boj.or.jp/about/recruit/rec261216a.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-16T11:00:00+09:00"
-    },
-    {
       "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
       "publisher": "SEC",
       "date": "2026-12-16T03:00:14+09:00"
-    },
-    {
-      "title": "金融安定理事会による市中協議文書「国債市場におけるノンバンクのレバレッジ取引戦略：金融安定モニタリングのための指標」の公表について",
-      "url": "https://www.boj.or.jp/intl_finance/meeting/group/gro261215a.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-15T17:00:00+09:00"
-    },
-    {
-      "title": "バーゼル銀行監督委員会による市中協議文書「『健全な流動性リスク管理及びその監督のための諸原則』の的を絞った改訂」の公表について",
-      "url": "https://www.boj.or.jp/finsys/intlact_fs/kisei/kis261215a.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-15T17:00:00+09:00"
-    },
-    {
-      "title": "短観（12月）＜調査全容＞",
-      "url": "https://www.boj.or.jp/statistics/tk/tankan12b.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-15T08:50:00+09:00"
     },
     {
       "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
@@ -1362,12 +1386,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-08T00:00:00+09:00"
     },
     {
-      "title": "Quarterly Financial Report",
-      "url": "https://www.census.gov/econ/qfr/",
-      "publisher": "U.S. Census Bureau",
-      "date": "2026-12-08T00:00:00+09:00"
-    },
-    {
       "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
       "publisher": "EIA",
@@ -1380,22 +1398,10 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-04T22:00:00+09:00"
     },
     {
-      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-      "publisher": "ECB",
-      "date": "2026-12-04T17:15:00+09:00"
-    },
-    {
       "title": "Natural gas generation set summer record as renewables gained market share",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
       "publisher": "EIA",
       "date": "2026-12-03T23:00:00+09:00"
-    },
-    {
-      "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-      "publisher": "ECB",
-      "date": "2026-12-03T02:30:00+09:00"
     },
     {
       "title": "Nevada relies on neighboring states for its transport fuels",
@@ -1420,12 +1426,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
       "publisher": "EIA",
       "date": "2026-11-30T23:00:00+09:00"
-    },
-    {
-      "title": "Global electricity generation more than doubled from 2000 to 2025",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
-      "publisher": "EIA",
-      "date": "2026-11-27T23:00:00+09:00"
     },
     {
       "title": "GDP, (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
@@ -2333,10 +2333,6 @@ window.MARKET_CALENDAR = {
       "unit": "%",
       "history": [
         {
-          "date": "2026-11-02",
-          "price": 4.91
-        },
-        {
           "date": "2026-11-03",
           "price": 4.95
         },
@@ -2451,6 +2447,10 @@ window.MARKET_CALENDAR = {
         {
           "date": "2026-12-15",
           "price": 4.84
+        },
+        {
+          "date": "2026-12-16",
+          "price": 4.9
         }
       ],
       "url": "https://fred.stlouisfed.org/series/DGS10"
