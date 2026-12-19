@@ -1,5 +1,5 @@
 window.MARKET_CALENDAR = {
-  "updatedAt": "2026-12-18T17:28:45+09:00",
+  "updatedAt": "2026-12-19T17:06:57+09:00",
   "coverage": [
     "2026-12-01",
     "2027-01-31"
@@ -1112,6 +1112,42 @@ window.MARKET_CALENDAR = {
   "analystTrends": [],
   "news": [
     {
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "publisher": "SEC",
+      "date": "2026-12-19T06:12:39+09:00"
+    },
+    {
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+      "publisher": "ECB",
+      "date": "2026-12-18T23:00:00+09:00"
+    },
+    {
+      "title": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
+      "publisher": "EIA",
+      "date": "2026-12-18T23:00:00+09:00"
+    },
+    {
+      "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+      "publisher": "SEC",
+      "date": "2026-12-18T22:50:00+09:00"
+    },
+    {
+      "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+      "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+      "date": "2026-12-18T22:30:00+09:00",
+      "publisher": "BEA"
+    },
+    {
+      "title": "ECB wage tracker at 2.7% in 2027",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "publisher": "ECB",
+      "date": "2026-12-18T18:00:00+09:00"
+    },
+    {
       "title": "総裁記者会見（12月18日）動画の配信開始",
       "url": "https://www.boj.or.jp/about/release/sousaidouga.htm",
       "publisher": "日本銀行",
@@ -1292,12 +1328,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-12T01:18:00+09:00"
     },
     {
-      "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
-      "publisher": "SEC",
-      "date": "2026-12-12T00:20:46+09:00"
-    },
-    {
       "title": "Business Formation Statistics",
       "url": "https://www.census.gov/econ/bfs/",
       "publisher": "U.S. Census Bureau",
@@ -1308,12 +1338,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.census.gov/services/index.html",
       "publisher": "U.S. Census Bureau",
       "date": "2026-12-11T00:00:00+09:00"
-    },
-    {
-      "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
-      "publisher": "SEC",
-      "date": "2026-12-10T23:57:00+09:00"
     },
     {
       "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
@@ -1374,12 +1398,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-08T22:30:00+09:00"
     },
     {
-      "title": "Philip R. Lane: Interview with Le Monde",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-      "publisher": "ECB",
-      "date": "2026-12-08T16:30:00+09:00"
-    },
-    {
       "title": "Quarterly Financial Report - Retail",
       "url": "https://www.census.gov/econ/qfr/",
       "publisher": "U.S. Census Bureau",
@@ -1390,12 +1408,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
       "publisher": "EIA",
       "date": "2026-12-07T23:00:00+09:00"
-    },
-    {
-      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-      "publisher": "ECB",
-      "date": "2026-12-04T22:00:00+09:00"
     },
     {
       "title": "Natural gas generation set summer record as renewables gained market share",
@@ -1420,12 +1432,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
       "publisher": "EIA",
       "date": "2026-12-01T23:00:00+09:00"
-    },
-    {
-      "title": "California is a large and changing fuel market",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
-      "publisher": "EIA",
-      "date": "2026-11-30T23:00:00+09:00"
     },
     {
       "title": "GDP, (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
@@ -1563,12 +1569,6 @@ window.MARKET_CALENDAR = {
       "title": "Direct Investment by Country and Industry, 2025",
       "url": "https://www.bea.gov/news/2026/direct-investment-country-and-industry-2025",
       "date": "2026-07-21T21:30:00+09:00",
-      "publisher": "BEA"
-    },
-    {
-      "title": "Activities of U.S. Affiliates of Foreign Multinational Enterprises, 2024",
-      "url": "https://www.bea.gov/news/2026/activities-us-affiliates-foreign-multinational-enterprises-2024",
-      "date": "2026-07-10T21:30:00+09:00",
       "publisher": "BEA"
     },
     {
