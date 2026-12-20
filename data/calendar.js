@@ -1,5 +1,5 @@
 window.MARKET_CALENDAR = {
-  "updatedAt": "2026-12-19T17:06:57+09:00",
+  "updatedAt": "2026-12-20T17:25:05+09:00",
   "coverage": [
     "2026-12-01",
     "2027-01-31"
