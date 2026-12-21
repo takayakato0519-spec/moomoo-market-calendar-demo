@@ -1,5 +1,5 @@
 window.MARKET_CALENDAR = {
-  "updatedAt": "2026-12-20T17:25:05+09:00",
+  "updatedAt": "2026-12-21T18:10:22+09:00",
   "coverage": [
     "2026-12-01",
     "2027-01-31"
@@ -1112,6 +1112,48 @@ window.MARKET_CALENDAR = {
   "analystTrends": [],
   "news": [
     {
+      "title": "金融経済調査および統計作成事務に関する「短期リサーチスタッフ」の募集について",
+      "url": "https://www.boj.or.jp/about/recruit/rec261221a.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-21T15:00:00+09:00"
+    },
+    {
+      "title": "【記者会見】植田総裁（12月18日分）",
+      "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+      "publisher": "日本銀行",
+      "date": "2026-12-21T14:10:00+09:00"
+    },
+    {
+      "title": "（金研ニュースレター）Economics of Payments XV conference",
+      "url": "https://www.boj.or.jp/about/release_2026/rel261221a.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-21T13:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場日の初値決定前の気配運用について：ユニテックフーズ（株）",
+      "url": "https://www.jpx.co.jp/news/1031/20261221_01.html",
+      "publisher": "JPX",
+      "date": "2026-12-21T13:00:00+09:00"
+    },
+    {
+      "title": "（論文）金融研究所DPS：金融・財政の連関と意図せざる均衡",
+      "url": "https://www.boj.or.jp/research/imes/dps/dps261221b.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-21T11:00:00+09:00"
+    },
+    {
+      "title": "（論文）金融研究所DPS：グローバル・バリュー・チェーンにおける供給ショックとインフレ圧力：ネットワーク中心性の役割",
+      "url": "https://www.boj.or.jp/research/imes/dps/dps261221a.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-21T11:00:00+09:00"
+    },
+    {
+      "title": "FSBレポ統計の日本分集計結果",
+      "url": "https://www.boj.or.jp/statistics/bis/repo/index.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-21T08:50:00+09:00"
+    },
+    {
       "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
       "publisher": "SEC",
@@ -1172,34 +1214,10 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-18T15:15:00+09:00"
     },
     {
-      "title": "金融市場調節方針の変更について",
-      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-12-18T12:40:00+09:00"
-    },
-    {
-      "title": "「補完当座預金制度基本要領」の一部改正について",
-      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-12-18T12:08:00+09:00"
-    },
-    {
       "title": "（参考）金融市場調節方針の変更（2026年12月金融政策決定会合）",
       "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "publisher": "日本銀行",
       "date": "2026-12-18T11:53:00+09:00"
-    },
-    {
-      "title": "報告省令レート（1月分）",
-      "url": "https://www.boj.or.jp/about/services/tame/tame_rate/syorei/hou2701.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-18T09:00:00+09:00"
-    },
-    {
-      "title": "基準外国為替相場及び裁定外国為替相場（1月分）",
-      "url": "https://www.boj.or.jp/about/services/tame/tame_rate/kijun/kiju2701.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-18T09:00:00+09:00"
     },
     {
       "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
@@ -1238,12 +1256,6 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-17T18:00:00+09:00"
     },
     {
-      "title": "実質輸出入の動向",
-      "url": "https://www.boj.or.jp/research/research_data/reri/index.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-17T16:00:00+09:00"
-    },
-    {
       "title": "[東証]グロース市場からプライム市場への変更：（株）ＢｕｙＳｅｌｌ　Ｔｅｃｈｎｏｌｏｇｉｅｓ",
       "url": "https://www.jpx.co.jp/listing/stocks/transfers/index.html",
       "publisher": "JPX",
@@ -1254,18 +1266,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.jpx.co.jp/news/1023/20261217-11.html",
       "publisher": "JPX",
       "date": "2026-12-17T16:00:00+09:00"
-    },
-    {
-      "title": "[東証]制限値幅の拡大：3銘柄",
-      "url": "https://www.jpx.co.jp/news/1030/20261217-01.html",
-      "publisher": "JPX",
-      "date": "2026-12-17T15:45:00+09:00"
-    },
-    {
-      "title": "資金循環統計（速報）（2026年第3四半期）",
-      "url": "https://www.boj.or.jp/statistics/sj/sj.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-17T08:50:00+09:00"
     },
     {
       "title": "Manufacturing and Trade Inventories and Sales",
