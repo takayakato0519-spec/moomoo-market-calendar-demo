@@ -1,5 +1,5 @@
 window.MARKET_CALENDAR = {
-  "updatedAt": "2026-12-24T17:59:40+09:00",
+  "updatedAt": "2026-12-25T18:12:25+09:00",
   "coverage": [
     "2026-12-01",
     "2027-01-31"
@@ -1080,12 +1080,16 @@ window.MARKET_CALENDAR = {
             "label": "PCE価格指数 前月比",
             "current": "0.1%",
             "previous": "0.3%",
+            "firstObserved": "0.1%",
+            "revisions": [],
             "change": "-0.2ポイント"
           },
           {
             "label": "コアPCE価格指数 前月比",
             "current": "0.2%",
             "previous": "0.3%",
+            "firstObserved": "0.2%",
+            "revisions": [],
             "change": "-0.1ポイント"
           }
         ]
@@ -1109,6 +1113,8 @@ window.MARKET_CALENDAR = {
             "current": "4.3%",
             "previous": "2.2%",
             "initialRelease": "3.4%",
+            "firstObserved": "4.3%",
+            "revisions": [],
             "change": "+2.1ポイント"
           }
         ]
@@ -1145,6 +1151,72 @@ window.MARKET_CALENDAR = {
   "analystTrends": [],
   "news": [
     {
+      "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2027年1～3月）",
+      "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "publisher": "日本銀行",
+      "date": "2026-12-25T17:00:00+09:00"
+    },
+    {
+      "title": "[東証]監理銘柄（確認中）の指定：（株）不動テトラ",
+      "url": "https://www.jpx.co.jp/news/1023/20261225-11.html",
+      "publisher": "JPX",
+      "date": "2026-12-25T16:40:00+09:00"
+    },
+    {
+      "title": "国債市場の流動性指標（11月）",
+      "url": "https://www.boj.or.jp/paym/bond/ryudo.pdf",
+      "publisher": "日本銀行",
+      "date": "2026-12-25T16:00:00+09:00"
+    },
+    {
+      "title": "[東証]新規上場の承認（スタンダード市場）：（株）ダイオーズ",
+      "url": "https://www.jpx.co.jp/listing/stocks/new/index.html",
+      "publisher": "JPX",
+      "date": "2026-12-25T16:00:00+09:00"
+    },
+    {
+      "title": "[東証]プライム市場からスタンダード市場への変更：（株）マーキュリアホールディングス",
+      "url": "https://www.jpx.co.jp/listing/stocks/transfers/index.html",
+      "publisher": "JPX",
+      "date": "2026-12-25T16:00:00+09:00"
+    },
+    {
+      "title": "[東証]上場廃止等の決定：OOKABE　GLASS（株）",
+      "url": "https://www.jpx.co.jp/news/1021/20261225-18.html",
+      "publisher": "JPX",
+      "date": "2026-12-25T15:45:00+09:00"
+    },
+    {
+      "title": "（論文）企業物価指数・2025年基準改定の最終案",
+      "url": "https://www.boj.or.jp/research/brp/ron_2026/ron261225a.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-25T14:00:00+09:00"
+    },
+    {
+      "title": "【対談】曹洞宗僧侶　藤田一照氏 vs 氷見野良三副総裁（広報誌「にちぎん」No.88　2026年冬号）",
+      "url": "https://www.boj.or.jp/about/koho_nichigin/backnumber/88-5.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-25T14:00:00+09:00"
+    },
+    {
+      "title": "【地域の底力】北海道函館市（広報誌「にちぎん」No.88　2026年冬号）",
+      "url": "https://www.boj.or.jp/about/koho_nichigin/backnumber/88-4.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-25T14:00:00+09:00"
+    },
+    {
+      "title": "【インタビュー】特殊メイクアップアーティスト、株式会社メイクアップディメンションズ代表取締役　江川悦子氏（広報誌「にちぎん」No.88　2026年冬号）",
+      "url": "https://www.boj.or.jp/about/koho_nichigin/backnumber/88-3.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-25T14:00:00+09:00"
+    },
+    {
+      "title": "広報誌「にちぎん」（2026年冬号掲載）",
+      "url": "https://www.boj.or.jp/about/koho_nichigin/index.htm",
+      "publisher": "日本銀行",
+      "date": "2026-12-25T14:00:00+09:00"
+    },
+    {
       "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
       "publisher": "ECB",
@@ -1169,52 +1241,10 @@ window.MARKET_CALENDAR = {
       "date": "2026-12-24T15:45:00+09:00"
     },
     {
-      "title": "DLT連携サンドボックスの取組み状況～中銀マネーのオンチェーン対応に向けた論点整理と検討状況～",
-      "url": "https://www.boj.or.jp/paym/digital/dig261224a1.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-12-24T15:00:00+09:00"
-    },
-    {
-      "title": "事務局説明資料（2）（第12回中央銀行デジタル通貨に関する連絡協議会）",
-      "url": "https://www.boj.or.jp/paym/digital/dig261224a.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-12-24T15:00:00+09:00"
-    },
-    {
-      "title": "事務局説明資料（1）（第12回中央銀行デジタル通貨に関する連絡協議会）",
-      "url": "https://www.boj.or.jp/paym/digital/dig261224b.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-12-24T15:00:00+09:00"
-    },
-    {
-      "title": "（日銀レビュー）進化する決済システムと中央銀行の役割",
-      "url": "https://www.boj.or.jp/research/wps_rev/rev_2026/rev26j15.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-24T15:00:00+09:00"
-    },
-    {
       "title": "[TOCOM]電力先物取引の2027年度に取引を開始する各限月のスケジュール及び取引単位等について",
       "url": "https://www.jpx.co.jp/news/2020/20261224-01.html",
       "publisher": "JPX",
       "date": "2026-12-24T15:00:00+09:00"
-    },
-    {
-      "title": "【講演】植田総裁「AIと日本経済」（日本経済団体連合会審議員会）",
-      "url": "https://www.boj.or.jp/about/press/koen_2026/ko261224a.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-24T12:47:00+09:00"
-    },
-    {
-      "title": "【挨拶】神山理事「踊り場から階段へ」（第12回中央銀行デジタル通貨に関する連絡協議会）",
-      "url": "https://www.boj.or.jp/about/press/koen_2026/ko261224b.htm",
-      "publisher": "日本銀行",
-      "date": "2026-12-24T10:00:00+09:00"
-    },
-    {
-      "title": "企業向けサービス価格指数（11月）",
-      "url": "https://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf",
-      "publisher": "日本銀行",
-      "date": "2026-12-24T08:50:00+09:00"
     },
     {
       "title": "[東証]メディシノバ・インク 株式（コード4875）の基準値段の変更について",
@@ -1245,30 +1275,6 @@ window.MARKET_CALENDAR = {
       "url": "https://www.census.gov/manufacturing/m3/",
       "publisher": "U.S. Census Bureau",
       "date": "2026-12-23T22:30:00+09:00"
-    },
-    {
-      "title": "[OSE]貴金属に係る限日現金決済先物取引の最終清算数値について",
-      "url": "https://www.jpx.co.jp/news/2020/20261223-01.html",
-      "publisher": "JPX",
-      "date": "2026-12-23T16:15:00+09:00"
-    },
-    {
-      "title": "[OSE]JPXデリバティブ市場の年間取引高が初の5億単位を突破",
-      "url": "https://www.jpx.co.jp/news/0060/20261223-01.html",
-      "publisher": "JPX",
-      "date": "2026-12-23T16:00:00+09:00"
-    },
-    {
-      "title": "[東証]新規上場日の初値決定前の気配運用について：（株）ＭＡＣオフィス",
-      "url": "https://www.jpx.co.jp/news/1031/20261223_01.html",
-      "publisher": "JPX",
-      "date": "2026-12-23T13:00:00+09:00"
-    },
-    {
-      "title": "[東証]監理銘柄（確認中）の指定：（株）サンリツ",
-      "url": "https://www.jpx.co.jp/news/1023/20261222-11.html",
-      "publisher": "JPX",
-      "date": "2026-12-22T19:40:00+09:00"
     },
     {
       "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
